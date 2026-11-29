@@ -1,0 +1,60 @@
+# Materials for guard-desk.obj
+
+newmtl Steel_Dark
+Kd 0.1412 0.1569 0.1726
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 302.5
+Pr 0.45
+Pm 0.5
+illum 2
+
+newmtl Laminate
+Kd 0.851 0.8392 0.8
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 250
+Pr 0.5
+Pm 0
+illum 2
+
+newmtl Plastic_Black
+Kd 0.0941 0.098 0.1059
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 302.5
+Pr 0.45
+Pm 0
+illum 2
+
+newmtl Screen_CCTV
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 722.5
+Pr 0.15
+Pm 0
+Ke 1 1 1
+illum 2
+map_Kd guard-desk-cctv.jpg
+map_Ke guard-desk-cctv.jpg
+
+newmtl Seat_Fabric
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 10
+Pr 0.9
+Pm 0
+illum 2
+map_Kd guard-desk-fabric.jpg
+map_Bump -bm 1 guard-desk-fabric_normal.jpg
+
+newmtl Chrome
+Kd 0.8863 0.898 0.9098
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 810
+Pr 0.1
+Pm 1
+illum 2

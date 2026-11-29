@@ -1,0 +1,41 @@
+# Materials for perimeter-fence.obj
+
+newmtl Galv
+Kd 0.6588 0.6784 0.6941
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 360
+Pr 0.4
+Pm 0.85
+illum 2
+
+newmtl Chain_Link
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 360
+Pr 0.4
+Pm 0.8
+illum 2
+map_Kd perimeter-fence-chain.png
+map_d perimeter-fence-chain.png
+
+newmtl Razor
+Kd 0.8314 0.8471 0.8588
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 640
+Pr 0.2
+Pm 1
+illum 2
+
+newmtl Concrete
+Kd 0.9098 0.902 0.8784
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 10
+Pr 0.9
+Pm 0
+illum 2
+map_Kd perimeter-fence-floor.jpg
+map_Bump -bm 1 perimeter-fence-floor_normal.jpg

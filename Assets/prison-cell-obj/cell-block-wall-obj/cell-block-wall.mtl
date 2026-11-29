@@ -1,0 +1,57 @@
+# Materials for cell-block-wall.obj
+
+newmtl Block_Wall
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 22.5
+Pr 0.85
+Pm 0
+illum 2
+map_Kd cell-block-wall-blocks.jpg
+
+newmtl Paint_Dado
+Kd 0.3843 0.502 0.4824
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 160
+Pr 0.6
+Pm 0
+illum 2
+
+newmtl Paint_Stripe
+Kd 0.8392 0.6314 0.1647
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 202.5
+Pr 0.55
+Pm 0
+illum 2
+
+newmtl Steel_Bars
+Kd 0.2275 0.251 0.2745
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 336.4
+Pr 0.42
+Pm 0.55
+illum 2
+
+newmtl Stainless
+Kd 0.7686 0.7843 0.7961
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 577.6
+Pr 0.24
+Pm 1
+illum 2
+
+newmtl Glass_Frost
+Kd 0.9098 0.9373 0.9412
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 490
+Pr 0.3
+Pm 0
+d 0.6
+illum 2

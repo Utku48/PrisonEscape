@@ -1,0 +1,115 @@
+# Materials for prison-cell.obj
+
+newmtl Block_Wall
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 22.5
+Pr 0.85
+Pm 0
+illum 2
+map_Kd prison-cell-blocks.jpg
+
+newmtl Paint_Dado
+Kd 0.3843 0.502 0.4824
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 160
+Pr 0.6
+Pm 0
+illum 2
+
+newmtl Paint_Stripe
+Kd 0.8392 0.6314 0.1647
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 202.5
+Pr 0.55
+Pm 0
+illum 2
+
+newmtl Floor_Concrete
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 10
+Pr 0.9
+Pm 0
+illum 2
+map_Kd prison-cell-floor.jpg
+map_Bump -bm 1 prison-cell-floor_normal.jpg
+
+newmtl Steel_Bars
+Kd 0.2275 0.251 0.2745
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 336.4
+Pr 0.42
+Pm 0.55
+illum 2
+
+newmtl Stainless
+Kd 0.7686 0.7843 0.7961
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 577.6
+Pr 0.24
+Pm 1
+illum 2
+
+newmtl Steel_Dark
+Kd 0.1412 0.1569 0.1726
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 302.5
+Pr 0.45
+Pm 0.5
+illum 2
+
+newmtl Mattress
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 10
+Pr 0.9
+Pm 0
+illum 2
+map_Kd prison-cell-canvas.jpg
+map_Bump -bm 1 prison-cell-canvas_normal.jpg
+
+newmtl Pillow
+Kd 0.8941 0.8941 0.8627
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 10
+Pr 0.9
+Pm 0
+illum 2
+
+newmtl Blanket
+Kd 0.4902 0.5137 0.498
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 2.5
+Pr 0.95
+Pm 0
+illum 2
+
+newmtl Bore_Dark
+Kd 0.0431 0.0431 0.0471
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 10
+Pr 0.9
+Pm 0
+illum 2
+
+newmtl Glass_Frost
+Kd 0.9098 0.9373 0.9412
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 490
+Pr 0.3
+Pm 0
+d 0.6
+illum 2
