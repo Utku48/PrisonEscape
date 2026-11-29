@@ -1,0 +1,36 @@
+PRISON ESCAPE — PRISON_LEVEL01
+Sahne: Assets/Scenes/Prison_Level01.unity
+
+TASARIM
+Tek katlı, üstü açık incelemeye uygun hapishane. Ana bina 14,4 x 26,4 m; avlu 14,4 x 10,8 m.
+İki yanda üçer hücre, 6 ayrı ranza, 4 yemekhane masası, gardiyan odası, müdür odası, çevrili avlu, açık ana çıkış ve 12 boş devriye noktası.
+Ana koridor 4,8 m; hücre açıklıkları 2,1 m; oda açıklıkları 2,2 m; ana çıkış ve avlu geçişi yaklaşık 3 m.
+
+ÖLÇÜ VE PİVOT ANALİZİ (X / Y / Z; metre)
+prison-cell: 3 / 3 / 3,176. Pivot ön cephe tabanında; derinlik -Z, ön cephe +Z. Yeni hücre ölçeği 1,6 / 1,1 / 1,6.
+bunk-bed: 0,85 / 1,75 / 2,018. Taban pivotu; ölçek 1,35.
+canteen-table: 1,2 / 0,76 / 1,6. Taban pivotu; ölçek 1,35.
+cell-block-wall: 3 / 3 / 0,28. Taban pivotu; ölçek 1,6 / 1,1 / 1.
+guard-desk: 2 / 1,281 / 1,4603. Taban pivotu; arka sandalye +Z uzanıyor. Gardiyan ölçeği 1,25; müdür ölçeği 1,15.
+perimeter-fence: 3,32 / 4,094 / 0,804. Taban pivotu; üst tel +Z yönüne yatıyor. Panel ölçeği 1,2 / 0,8 / 1; nominal panel açıklığı 3,6 m.
+Karakterlerin boyu yaklaşık 2–2,3 m. Merkezde bulunan kök pivotu korunarak zemine göre yükseltildi.
+
+ORİJİNAL VARLIKLARIN KORUNMASI
+SampleScene ve kaynak assetler değiştirilmedi. Karakterler kaynak sahneden kopyalandı.
+Altı karakterin alt nesne yolları, yerel Transform değerleri, mesh ve materyal referansları kaynak sahneyle karşılaştırıldı: fark yok.
+Çevre materyalleri bu klasördeki ayrı materyallerdir.
+PrisonCell_OpenShell: yalnızca yeni mesh kopyasında kapalı ön parmaklıklar ve yerleşik ranza kaldırıldı; giriş parmaklıkları ve ayrı bunk-bed kullanıldı. Kaynak OBJ korunur.
+Perimeter_OpenRail: yalnızca yeni mesh kopyasında opak tel düzlemi ve yinelenen direkler kaldırıldı. Ortak direkler ve geometrik parmaklık dolgusu eklendi. Kaynak OBJ korunur.
+
+KONTROLLER
+1,2 m çap / 2,35 m yükseklik kapsülle her hücre girişinde 21 örnek: engel yok.
+0,30 m ızgarada Collider ve zemin desteği ile doğrulanan 2800 yürünebilir örneğin tamamı ana çıkış koridoruna bağlı.
+6 hücre, iki idari oda, yemekhane, avlu ve ana çıkış erişilebilir.
+Karakterlerin çevre Colliderlarıyla kesişmesi yok; görünür tabanları zeminden yaklaşık 2 mm yukarıda.
+Eksik script yok. Son Console sorgusunda hata yok; MCP WebSocket is not initialised uyarısı var. Son aktif sahne sorgusu başarılı; sahne kaydedilmiş durumda.
+Genel görünüm, ters açı, hücre girişi ve Scene View ekran görüntüleri Captures/Prison_Level01 altında.
+
+SONRAKİ DERSLER
+NavMesh henüz bake edilmedi; statik mimari ve Colliderlar hazırdır.
+Hareket, AI, kapı etkileşimi/animasyonu, ticaret, DOTween, UI ve GameManager eklenmedi.
+Kapılar statik açık yerleşimdir. Müdür odası temel mobilyasıyla ileriki leveller için ayrılmıştır.

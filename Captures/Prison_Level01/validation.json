@@ -1,0 +1,254 @@
+{
+    "scene":  "Assets/Scenes/Prison_Level01.unity",
+    "saved":  true,
+    "sourceSceneUnchanged":  true,
+    "geometryValidation":  {
+                               "radius":  0.6,
+                               "height":  2.35,
+                               "cellEntrances":  [
+                                                     {
+                                                         "cell":  "Cell_01",
+                                                         "samples":  21,
+                                                         "blocked":  [
+
+                                                                     ]
+                                                     },
+                                                     {
+                                                         "cell":  "Cell_02",
+                                                         "samples":  21,
+                                                         "blocked":  [
+
+                                                                     ]
+                                                     },
+                                                     {
+                                                         "cell":  "Cell_03",
+                                                         "samples":  21,
+                                                         "blocked":  [
+
+                                                                     ]
+                                                     },
+                                                     {
+                                                         "cell":  "Cell_04",
+                                                         "samples":  21,
+                                                         "blocked":  [
+
+                                                                     ]
+                                                     },
+                                                     {
+                                                         "cell":  "Cell_05",
+                                                         "samples":  21,
+                                                         "blocked":  [
+
+                                                                     ]
+                                                     },
+                                                     {
+                                                         "cell":  "Cell_06",
+                                                         "samples":  21,
+                                                         "blocked":  [
+
+                                                                     ]
+                                                     }
+                                                 ],
+                               "characters":  [
+                                                  {
+                                                      "name":  "Player",
+                                                      "visualFloorGap":  0.002000019,
+                                                      "colliderFloorGap":  0.0135441273,
+                                                      "overlaps":  [
+
+                                                                   ]
+                                                  },
+                                                  {
+                                                      "name":  "Guardian1",
+                                                      "visualFloorGap":  0.00199995935,
+                                                      "colliderFloorGap":  0.00199989974,
+                                                      "overlaps":  [
+
+                                                                   ]
+                                                  },
+                                                  {
+                                                      "name":  "GuardianR",
+                                                      "visualFloorGap":  0.00199995935,
+                                                      "colliderFloorGap":  0.00199989974,
+                                                      "overlaps":  [
+
+                                                                   ]
+                                                  },
+                                                  {
+                                                      "name":  "DGuilty",
+                                                      "visualFloorGap":  0.002000019,
+                                                      "colliderFloorGap":  0.0135441273,
+                                                      "overlaps":  [
+
+                                                                   ]
+                                                  },
+                                                  {
+                                                      "name":  "KGuilty",
+                                                      "visualFloorGap":  0.002000019,
+                                                      "colliderFloorGap":  0.0135441273,
+                                                      "overlaps":  [
+
+                                                                   ]
+                                                  },
+                                                  {
+                                                      "name":  "Guilty",
+                                                      "visualFloorGap":  0.002000019,
+                                                      "colliderFloorGap":  0.0135441273,
+                                                      "overlaps":  [
+
+                                                                   ]
+                                                  }
+                                              ],
+                               "gridStep":  0.3,
+                               "freeNodes":  2800,
+                               "reachedNodes":  2800,
+                               "connectivity":  [
+                                                    {
+                                                        "area":  "MainExit",
+                                                        "reachable":  true,
+                                                        "free":  true,
+                                                        "obstacles":  [
+
+                                                                      ]
+                                                    },
+                                                    {
+                                                        "area":  "GuardRoom",
+                                                        "reachable":  true,
+                                                        "free":  true,
+                                                        "obstacles":  [
+
+                                                                      ]
+                                                    },
+                                                    {
+                                                        "area":  "WardenRoom",
+                                                        "reachable":  true,
+                                                        "free":  true,
+                                                        "obstacles":  [
+
+                                                                      ]
+                                                    },
+                                                    {
+                                                        "area":  "Canteen",
+                                                        "reachable":  true,
+                                                        "free":  true,
+                                                        "obstacles":  [
+
+                                                                      ]
+                                                    },
+                                                    {
+                                                        "area":  "Courtyard",
+                                                        "reachable":  true,
+                                                        "free":  true,
+                                                        "obstacles":  [
+
+                                                                      ]
+                                                    },
+                                                    {
+                                                        "area":  "Cell_01",
+                                                        "reachable":  true,
+                                                        "free":  true,
+                                                        "obstacles":  [
+
+                                                                      ]
+                                                    },
+                                                    {
+                                                        "area":  "Cell_02",
+                                                        "reachable":  true,
+                                                        "free":  true,
+                                                        "obstacles":  [
+
+                                                                      ]
+                                                    },
+                                                    {
+                                                        "area":  "Cell_03",
+                                                        "reachable":  true,
+                                                        "free":  true,
+                                                        "obstacles":  [
+
+                                                                      ]
+                                                    },
+                                                    {
+                                                        "area":  "Cell_04",
+                                                        "reachable":  true,
+                                                        "free":  true,
+                                                        "obstacles":  [
+
+                                                                      ]
+                                                    },
+                                                    {
+                                                        "area":  "Cell_05",
+                                                        "reachable":  true,
+                                                        "free":  true,
+                                                        "obstacles":  [
+
+                                                                      ]
+                                                    },
+                                                    {
+                                                        "area":  "Cell_06",
+                                                        "reachable":  true,
+                                                        "free":  true,
+                                                        "obstacles":  [
+
+                                                                      ]
+                                                    }
+                                                ]
+                           },
+    "characterPreservation":  {
+                                  "characters":  [
+                                                     {
+                                                         "name":  "Player",
+                                                         "sourceObjects":  11,
+                                                         "levelObjects":  11
+                                                     },
+                                                     {
+                                                         "name":  "Guardian1",
+                                                         "sourceObjects":  11,
+                                                         "levelObjects":  11
+                                                     },
+                                                     {
+                                                         "name":  "GuardianR",
+                                                         "sourceObjects":  11,
+                                                         "levelObjects":  11
+                                                     },
+                                                     {
+                                                         "name":  "DGuilty",
+                                                         "sourceObjects":  9,
+                                                         "levelObjects":  9
+                                                     },
+                                                     {
+                                                         "name":  "KGuilty",
+                                                         "sourceObjects":  9,
+                                                         "levelObjects":  9
+                                                     },
+                                                     {
+                                                         "name":  "Guilty",
+                                                         "sourceObjects":  9,
+                                                         "levelObjects":  9
+                                                     }
+                                                 ],
+                                  "mismatches":  [
+
+                                                 ],
+                                  "missingScripts":  0,
+                                  "totalGameObjects":  539,
+                                  "meshTriangles":  229020,
+                                  "sceneDirty":  false,
+                                  "scene":  "Assets/Scenes/Prison_Level01.unity"
+                              },
+    "waypoints":  {
+                      "waypoints":  12,
+                      "blocked":  [
+
+                                  ],
+                      "saved":  true
+                  },
+    "navMeshBaked":  false,
+    "runtimeScriptsAdded":  0,
+    "finalConsole":  {
+                         "errors":  0,
+                         "warnings":  [
+                                          "MCP WebSocket: WebSocket is not initialised"
+                                      ],
+                         "finalSceneQuerySucceeded":  true
+                     }
+}

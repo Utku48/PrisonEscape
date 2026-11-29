@@ -1,0 +1,1582 @@
+{
+  "scene": "Assets/Scenes/Prison_Level01_V2.unity",
+  "sourceScenePreserved": true,
+  "sourceV1Sha256": "7E4EA1F71C66222C9D2474AB30E34BA665FA1D5300D8E7A855D8BE6B7A614B2B",
+  "sampleSceneSha256": "E1CB17EA60ABE86DC80062DCE769F1FC1AE4CC84DCE4276D79E85B9CC15B0ED8",
+  "dimensions": {
+    "cellFootprint": [
+      6.6,
+      6.6
+    ],
+    "cellExpansionPercent": 37.5,
+    "corridorFloorWidth": 6,
+    "wallHeight": 3.8,
+    "canteenFootprint": [
+      19.2,
+      8.8
+    ],
+    "guardRoomFootprint": [
+      6.6,
+      7.6
+    ],
+    "wardenRoomFootprint": [
+      6.6,
+      7.6
+    ],
+    "courtyardFootprint": [
+      19.2,
+      14.4
+    ]
+  },
+  "inventory": {
+    "scene": "Assets/Scenes/Prison_Level01_V2.unity",
+    "saved": true,
+    "gameplayPoints": [
+      {
+        "path": "GameplayPoints/PlayerSpawnPoint",
+        "position": [
+          -5.90000057,
+          1.07954419,
+          -7.09999943
+        ],
+        "localPosition": [
+          -5.90000057,
+          1.07954419,
+          -7.09999943
+        ],
+        "localEuler": [
+          0,
+          90,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/Guardian1SpawnPoint",
+        "position": [
+          -7,
+          1.068,
+          -11.6
+        ],
+        "localPosition": [
+          -7,
+          1.068,
+          -11.6
+        ],
+        "localEuler": [
+          0,
+          90,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/GuardianRSpawnPoint",
+        "position": [
+          1.35,
+          1.068,
+          3.7
+        ],
+        "localPosition": [
+          1.35,
+          1.068,
+          3.7
+        ],
+        "localEuler": [
+          0,
+          180,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/WardenSpawnPoint",
+        "position": [
+          6.3,
+          1.066,
+          -11.8
+        ],
+        "localPosition": [
+          6.3,
+          1.066,
+          -11.8
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/PrisonerSpawnPoints/DGuiltySpawnPoint",
+        "position": [
+          6.700001,
+          1.07954419,
+          -6.59999943
+        ],
+        "localPosition": [
+          6.700001,
+          1.07954419,
+          -6.59999943
+        ],
+        "localEuler": [
+          0,
+          270,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/PrisonerSpawnPoints/KGuiltySpawnPoint",
+        "position": [
+          -6.700001,
+          1.07954419,
+          -0.09999943
+        ],
+        "localPosition": [
+          -6.700001,
+          1.07954419,
+          -0.09999943
+        ],
+        "localEuler": [
+          0,
+          90,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/PrisonerSpawnPoints/GuiltySpawnPoint",
+        "position": [
+          6.700001,
+          1.07954419,
+          6.50000048
+        ],
+        "localPosition": [
+          6.700001,
+          1.07954419,
+          6.50000048
+        ],
+        "localEuler": [
+          0,
+          270,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/PrisonerSpawnPoints/GuiltyGreenSpawnPoint",
+        "position": [
+          -5.618143,
+          1.07954419,
+          6.163826
+        ],
+        "localPosition": [
+          -5.618143,
+          1.07954419,
+          6.163826
+        ],
+        "localEuler": [
+          0,
+          73.90771,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/PrisonerSpawnPoints/GuiltyGreen02SpawnPoint",
+        "position": [
+          6.05,
+          1.07954419,
+          -1.34
+        ],
+        "localPosition": [
+          6.05,
+          1.07954419,
+          -1.34
+        ],
+        "localEuler": [
+          0,
+          286.173157,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/ItemSpawnPoints/MoneySpawn_01",
+        "position": [
+          8.630001,
+          0.88,
+          -6.59999943
+        ],
+        "localPosition": [
+          8.630001,
+          0.88,
+          -6.59999943
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/ItemSpawnPoints/MoneySpawn_02",
+        "position": [
+          -5.9,
+          1.132,
+          12.4
+        ],
+        "localPosition": [
+          -5.9,
+          1.132,
+          12.4
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/ItemSpawnPoints/MoneySpawn_03",
+        "position": [
+          5.9,
+          1.132,
+          16.2
+        ],
+        "localPosition": [
+          5.9,
+          1.132,
+          16.2
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/ItemSpawnPoints/KeySpawn_01",
+        "position": [
+          -6.3,
+          1.066,
+          -15.9
+        ],
+        "localPosition": [
+          -6.3,
+          1.066,
+          -15.9
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/ItemSpawnPoints/CardSpawn_01",
+        "position": [
+          6.3,
+          0.996,
+          -15.9
+        ],
+        "localPosition": [
+          6.3,
+          0.996,
+          -15.9
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/HidingSpots/HidingSpot_01",
+        "position": [
+          -8.1,
+          0.066,
+          -11.3
+        ],
+        "localPosition": [
+          -8.1,
+          0.066,
+          -11.3
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/HidingSpots/HidingSpot_02",
+        "position": [
+          8.1,
+          0.066,
+          -11.3
+        ],
+        "localPosition": [
+          8.1,
+          0.066,
+          -11.3
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/HidingSpots/HidingSpot_03",
+        "position": [
+          -7.05,
+          0.066,
+          14.1
+        ],
+        "localPosition": [
+          -7.05,
+          0.066,
+          14.1
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "GameplayPoints/ExitPoint",
+        "position": [
+          0,
+          0.066,
+          -20
+        ],
+        "localPosition": [
+          0,
+          0.066,
+          -20
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "waypoints": [
+      {
+        "path": "Waypoints/Guardian1_Waypoints/Point_01",
+        "position": [
+          -5.7,
+          0.066,
+          -11.3
+        ],
+        "localPosition": [
+          -5.7,
+          0.066,
+          -11.3
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Waypoints/Guardian1_Waypoints/Point_02",
+        "position": [
+          -1.45,
+          0.066,
+          -13.7
+        ],
+        "localPosition": [
+          -1.45,
+          0.066,
+          -13.7
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Waypoints/Guardian1_Waypoints/Point_03",
+        "position": [
+          -1.45,
+          0.066,
+          -6.6
+        ],
+        "localPosition": [
+          -1.45,
+          0.066,
+          -6.6
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Waypoints/Guardian1_Waypoints/Point_04",
+        "position": [
+          -1.45,
+          0.066,
+          6.6
+        ],
+        "localPosition": [
+          -1.45,
+          0.066,
+          6.6
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Waypoints/GuardianR_Waypoints/Point_01",
+        "position": [
+          1.45,
+          0.066,
+          -8
+        ],
+        "localPosition": [
+          1.45,
+          0.066,
+          -8
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Waypoints/GuardianR_Waypoints/Point_02",
+        "position": [
+          1.45,
+          0.066,
+          -1
+        ],
+        "localPosition": [
+          1.45,
+          0.066,
+          -1
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Waypoints/GuardianR_Waypoints/Point_03",
+        "position": [
+          1.45,
+          0.066,
+          7.8
+        ],
+        "localPosition": [
+          1.45,
+          0.066,
+          7.8
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Waypoints/GuardianR_Waypoints/Point_04",
+        "position": [
+          1.45,
+          0.066,
+          14.3
+        ],
+        "localPosition": [
+          1.45,
+          0.066,
+          14.3
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Waypoints/Warden_Waypoints/Point_01",
+        "position": [
+          6.3,
+          0.066,
+          -11.8
+        ],
+        "localPosition": [
+          6.3,
+          0.066,
+          -11.8
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Waypoints/Warden_Waypoints/Point_02",
+        "position": [
+          0,
+          0.066,
+          -8.5
+        ],
+        "localPosition": [
+          0,
+          0.066,
+          -8.5
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Waypoints/Warden_Waypoints/Point_03",
+        "position": [
+          0,
+          0.066,
+          14.3
+        ],
+        "localPosition": [
+          0,
+          0.066,
+          14.3
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Waypoints/Warden_Waypoints/Point_04",
+        "position": [
+          0,
+          0.066,
+          26
+        ],
+        "localPosition": [
+          0,
+          0.066,
+          26
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "interactions": [
+      {
+        "path": "Environment/Cells/Cell_01/InteractionPoint",
+        "position": [
+          -2.14999986,
+          0.965999961,
+          -6.6
+        ],
+        "localPosition": [
+          0,
+          0.965999961,
+          0.85
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Environment/Cells/Cell_02/InteractionPoint",
+        "position": [
+          2.14999986,
+          0.965999961,
+          -6.6
+        ],
+        "localPosition": [
+          0,
+          0.965999961,
+          0.85
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Environment/Cells/Cell_03/InteractionPoint",
+        "position": [
+          -2.14999986,
+          0.965999961,
+          -1.1920929e-7
+        ],
+        "localPosition": [
+          0,
+          0.965999961,
+          0.85
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Environment/Cells/Cell_04/InteractionPoint",
+        "position": [
+          2.14999986,
+          0.965999961,
+          -1.1920929e-7
+        ],
+        "localPosition": [
+          0,
+          0.965999961,
+          0.85
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Environment/Cells/Cell_05/InteractionPoint",
+        "position": [
+          -2.14999986,
+          0.965999961,
+          6.6
+        ],
+        "localPosition": [
+          0,
+          0.965999961,
+          0.85
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "path": "Environment/Cells/Cell_06/InteractionPoint",
+        "position": [
+          2.14999986,
+          0.965999961,
+          6.6
+        ],
+        "localPosition": [
+          0,
+          0.965999961,
+          0.85
+        ],
+        "localEuler": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "doors": [
+      {
+        "pose": {
+          "path": "Environment/Cells/Cell_01/Kapi",
+          "position": [
+            -2.93999982,
+            0.078,
+            -5.35
+          ],
+          "localPosition": [
+            -1.25,
+            0.078,
+            0.06
+          ],
+          "localEuler": [
+            0,
+            0,
+            0
+          ]
+        },
+        "openLocalY": 90,
+        "isStatic": false,
+        "kinematic": true,
+        "colliderSize": [
+          2.5,
+          3.04,
+          0.12
+        ]
+      },
+      {
+        "pose": {
+          "path": "Environment/Cells/Cell_02/Kapi",
+          "position": [
+            2.94,
+            0.078,
+            -7.85000038
+          ],
+          "localPosition": [
+            -1.25,
+            0.078,
+            0.06
+          ],
+          "localEuler": [
+            0,
+            0,
+            0
+          ]
+        },
+        "openLocalY": 90,
+        "isStatic": false,
+        "kinematic": true,
+        "colliderSize": [
+          2.5,
+          3.04,
+          0.12
+        ]
+      },
+      {
+        "pose": {
+          "path": "Environment/Cells/Cell_03/Kapi",
+          "position": [
+            -2.93999982,
+            0.078,
+            1.25
+          ],
+          "localPosition": [
+            -1.25,
+            0.078,
+            0.06
+          ],
+          "localEuler": [
+            0,
+            0,
+            0
+          ]
+        },
+        "openLocalY": 90,
+        "isStatic": false,
+        "kinematic": true,
+        "colliderSize": [
+          2.5,
+          3.04,
+          0.12
+        ]
+      },
+      {
+        "pose": {
+          "path": "Environment/Cells/Cell_04/Kapi",
+          "position": [
+            2.94,
+            0.078,
+            -1.25000024
+          ],
+          "localPosition": [
+            -1.25,
+            0.078,
+            0.06
+          ],
+          "localEuler": [
+            0,
+            0,
+            0
+          ]
+        },
+        "openLocalY": 90,
+        "isStatic": false,
+        "kinematic": true,
+        "colliderSize": [
+          2.5,
+          3.04,
+          0.12
+        ]
+      },
+      {
+        "pose": {
+          "path": "Environment/Cells/Cell_05/Kapi",
+          "position": [
+            -2.93999982,
+            0.078,
+            7.85
+          ],
+          "localPosition": [
+            -1.25,
+            0.078,
+            0.06
+          ],
+          "localEuler": [
+            0,
+            0,
+            0
+          ]
+        },
+        "openLocalY": 90,
+        "isStatic": false,
+        "kinematic": true,
+        "colliderSize": [
+          2.5,
+          3.04,
+          0.12
+        ]
+      },
+      {
+        "pose": {
+          "path": "Environment/Cells/Cell_06/Kapi",
+          "position": [
+            2.94,
+            0.078,
+            5.34999943
+          ],
+          "localPosition": [
+            -1.25,
+            0.078,
+            0.06
+          ],
+          "localEuler": [
+            0,
+            0,
+            0
+          ]
+        },
+        "openLocalY": 90,
+        "isStatic": false,
+        "kinematic": true,
+        "colliderSize": [
+          2.5,
+          3.04,
+          0.12
+        ]
+      },
+      {
+        "pose": {
+          "path": "Environment/Exit/MainGate/Kapi_Left",
+          "position": [
+            -1.7,
+            0.078,
+            -17.5
+          ],
+          "localPosition": [
+            -1.7,
+            0.078,
+            0
+          ],
+          "localEuler": [
+            0,
+            0,
+            0
+          ]
+        },
+        "openLocalY": 90,
+        "isStatic": false,
+        "kinematic": true,
+        "colliderSize": [
+          1.68,
+          3.04,
+          0.12
+        ]
+      },
+      {
+        "pose": {
+          "path": "Environment/Exit/MainGate/Kapi_Right",
+          "position": [
+            1.7,
+            0.078,
+            -17.5
+          ],
+          "localPosition": [
+            1.7,
+            0.078,
+            0
+          ],
+          "localEuler": [
+            0,
+            0,
+            0
+          ]
+        },
+        "openLocalY": -90,
+        "isStatic": false,
+        "kinematic": true,
+        "colliderSize": [
+          1.68,
+          3.04,
+          0.12
+        ]
+      },
+      {
+        "pose": {
+          "path": "Environment/GuardRoom/DoorAssembly/Kapi",
+          "position": [
+            -2.93999982,
+            0.078,
+            -12.45
+          ],
+          "localPosition": [
+            -1.25,
+            0.078,
+            0.06
+          ],
+          "localEuler": [
+            0,
+            0,
+            0
+          ]
+        },
+        "openLocalY": 90,
+        "isStatic": false,
+        "kinematic": true,
+        "colliderSize": [
+          2.5,
+          3.04,
+          0.12
+        ]
+      },
+      {
+        "pose": {
+          "path": "Environment/WardenRoom/DoorAssembly/Kapi",
+          "position": [
+            2.93999982,
+            0.078,
+            -12.45
+          ],
+          "localPosition": [
+            1.25,
+            0.078,
+            0.06
+          ],
+          "localEuler": [
+            0,
+            0,
+            0
+          ]
+        },
+        "openLocalY": -90,
+        "isStatic": false,
+        "kinematic": true,
+        "colliderSize": [
+          2.5,
+          3.04,
+          0.12
+        ]
+      },
+      {
+        "pose": {
+          "path": "Environment/Courtyard/CourtyardGate/Kapi_Left",
+          "position": [
+            -1.72,
+            0.078,
+            18.56
+          ],
+          "localPosition": [
+            -1.7,
+            0.078,
+            0
+          ],
+          "localEuler": [
+            0,
+            0,
+            0
+          ]
+        },
+        "openLocalY": -90,
+        "isStatic": false,
+        "kinematic": true,
+        "colliderSize": [
+          1.68,
+          3.04,
+          0.12
+        ]
+      },
+      {
+        "pose": {
+          "path": "Environment/Courtyard/CourtyardGate/Kapi_Right",
+          "position": [
+            1.68000007,
+            0.078,
+            18.56
+          ],
+          "localPosition": [
+            1.7,
+            0.078,
+            0
+          ],
+          "localEuler": [
+            0,
+            0,
+            0
+          ]
+        },
+        "openLocalY": 90,
+        "isStatic": false,
+        "kinematic": true,
+        "colliderSize": [
+          1.68,
+          3.04,
+          0.12
+        ]
+      }
+    ],
+    "environmentGroups": 591
+  },
+  "navigationValidation": {
+    "characters": [
+      {
+        "name": "Player",
+        "visualHeight": 2.27424335,
+        "visualFloorGap": 0.002000019,
+        "capsuleHeight": 2,
+        "capsuleRadius": 0.5,
+        "collisions": []
+      },
+      {
+        "name": "Guardian1",
+        "visualHeight": 2.24911451,
+        "visualFloorGap": 0.00199995935,
+        "capsuleHeight": 2,
+        "capsuleRadius": 0.5,
+        "collisions": []
+      },
+      {
+        "name": "GuardianR",
+        "visualHeight": 2.28793669,
+        "visualFloorGap": 0.00199995935,
+        "capsuleHeight": 2,
+        "capsuleRadius": 0.5,
+        "collisions": []
+      },
+      {
+        "name": "DGuilty",
+        "visualHeight": 2.011544,
+        "visualFloorGap": 0.002000019,
+        "capsuleHeight": 2,
+        "capsuleRadius": 0.5,
+        "collisions": []
+      },
+      {
+        "name": "KGuilty",
+        "visualHeight": 2.011544,
+        "visualFloorGap": 0.002000019,
+        "capsuleHeight": 2,
+        "capsuleRadius": 0.5,
+        "collisions": []
+      },
+      {
+        "name": "Guilty",
+        "visualHeight": 2.011544,
+        "visualFloorGap": 0.002000019,
+        "capsuleHeight": 2,
+        "capsuleRadius": 0.5,
+        "collisions": []
+      }
+    ],
+    "navigation": {
+      "doorStateDuringTest": "open",
+      "capsuleRadius": 0.6,
+      "capsuleHeight": 2.35,
+      "gridStep": 0.3,
+      "freeNodes": 6380,
+      "reachedNodes": 6380,
+      "cellEntrances": [
+        {
+          "cell": "Cell_01",
+          "checkedSamples": 27,
+          "blocked": []
+        },
+        {
+          "cell": "Cell_02",
+          "checkedSamples": 27,
+          "blocked": []
+        },
+        {
+          "cell": "Cell_03",
+          "checkedSamples": 27,
+          "blocked": []
+        },
+        {
+          "cell": "Cell_04",
+          "checkedSamples": 27,
+          "blocked": []
+        },
+        {
+          "cell": "Cell_05",
+          "checkedSamples": 27,
+          "blocked": []
+        },
+        {
+          "cell": "Cell_06",
+          "checkedSamples": 27,
+          "blocked": []
+        }
+      ],
+      "targets": [
+        {
+          "target": "MainExit",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "GuardRoom",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "WardenRoom",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Canteen",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Courtyard",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Cell_01",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Environment/Cells/Cell_01/InteractionPoint",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Cell_02",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Environment/Cells/Cell_02/InteractionPoint",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Cell_03",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Environment/Cells/Cell_03/InteractionPoint",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Cell_04",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Environment/Cells/Cell_04/InteractionPoint",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Cell_05",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Environment/Cells/Cell_05/InteractionPoint",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Cell_06",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Environment/Cells/Cell_06/InteractionPoint",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Waypoints/Guardian1_Waypoints/Point_01",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Waypoints/Guardian1_Waypoints/Point_02",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Waypoints/Guardian1_Waypoints/Point_03",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Waypoints/Guardian1_Waypoints/Point_04",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Waypoints/GuardianR_Waypoints/Point_01",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Waypoints/GuardianR_Waypoints/Point_02",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Waypoints/GuardianR_Waypoints/Point_03",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Waypoints/GuardianR_Waypoints/Point_04",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Waypoints/Warden_Waypoints/Point_01",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Waypoints/Warden_Waypoints/Point_02",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Waypoints/Warden_Waypoints/Point_03",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "Waypoints/Warden_Waypoints/Point_04",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "GameplayPoints/PlayerSpawnPoint",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "GameplayPoints/Guardian1SpawnPoint",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "GameplayPoints/GuardianRSpawnPoint",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "GameplayPoints/WardenSpawnPoint",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "GameplayPoints/PrisonerSpawnPoints/DGuiltySpawnPoint",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "GameplayPoints/PrisonerSpawnPoints/KGuiltySpawnPoint",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "GameplayPoints/PrisonerSpawnPoints/GuiltySpawnPoint",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "GameplayPoints/HidingSpots/HidingSpot_01",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "GameplayPoints/HidingSpots/HidingSpot_02",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "GameplayPoints/HidingSpots/HidingSpot_03",
+          "reachable": true,
+          "colliders": []
+        },
+        {
+          "target": "GameplayPoints/ExitPoint",
+          "reachable": true,
+          "colliders": []
+        }
+      ],
+      "unreachedExamples": []
+    },
+    "allDoorsRestoredClosed": true,
+    "runtimeMonoBehaviours": 1,
+    "missingScripts": 0
+  },
+  "doorValidation": {
+    "fontPixels": {
+      "clear": 106287,
+      "solid": 18987
+    },
+    "doors": [
+      {
+        "path": "Environment/Cells/Cell_01/Kapi",
+        "openLocalY": 90,
+        "closedLocalEuler": [
+          0,
+          0,
+          0
+        ],
+        "staticFlag": false,
+        "samples": 19,
+        "collisions": []
+      },
+      {
+        "path": "Environment/Cells/Cell_02/Kapi",
+        "openLocalY": 90,
+        "closedLocalEuler": [
+          0,
+          0,
+          0
+        ],
+        "staticFlag": false,
+        "samples": 19,
+        "collisions": []
+      },
+      {
+        "path": "Environment/Cells/Cell_03/Kapi",
+        "openLocalY": 90,
+        "closedLocalEuler": [
+          0,
+          0,
+          0
+        ],
+        "staticFlag": false,
+        "samples": 19,
+        "collisions": []
+      },
+      {
+        "path": "Environment/Cells/Cell_04/Kapi",
+        "openLocalY": 90,
+        "closedLocalEuler": [
+          0,
+          0,
+          0
+        ],
+        "staticFlag": false,
+        "samples": 19,
+        "collisions": []
+      },
+      {
+        "path": "Environment/Cells/Cell_05/Kapi",
+        "openLocalY": 90,
+        "closedLocalEuler": [
+          0,
+          0,
+          0
+        ],
+        "staticFlag": false,
+        "samples": 19,
+        "collisions": []
+      },
+      {
+        "path": "Environment/Cells/Cell_06/Kapi",
+        "openLocalY": 90,
+        "closedLocalEuler": [
+          0,
+          0,
+          0
+        ],
+        "staticFlag": false,
+        "samples": 19,
+        "collisions": []
+      },
+      {
+        "path": "Environment/Exit/MainGate/Kapi_Left",
+        "openLocalY": 90,
+        "closedLocalEuler": [
+          0,
+          0,
+          0
+        ],
+        "staticFlag": false,
+        "samples": 19,
+        "collisions": []
+      },
+      {
+        "path": "Environment/Exit/MainGate/Kapi_Right",
+        "openLocalY": -90,
+        "closedLocalEuler": [
+          0,
+          0,
+          0
+        ],
+        "staticFlag": false,
+        "samples": 19,
+        "collisions": []
+      },
+      {
+        "path": "Environment/GuardRoom/DoorAssembly/Kapi",
+        "openLocalY": 90,
+        "closedLocalEuler": [
+          0,
+          0,
+          0
+        ],
+        "staticFlag": false,
+        "samples": 19,
+        "collisions": []
+      },
+      {
+        "path": "Environment/WardenRoom/DoorAssembly/Kapi",
+        "openLocalY": -90,
+        "closedLocalEuler": [
+          0,
+          0,
+          0
+        ],
+        "staticFlag": false,
+        "samples": 19,
+        "collisions": []
+      },
+      {
+        "path": "Environment/Courtyard/CourtyardGate/Kapi_Left",
+        "openLocalY": -90,
+        "closedLocalEuler": [
+          0,
+          0,
+          0
+        ],
+        "staticFlag": false,
+        "samples": 19,
+        "collisions": []
+      },
+      {
+        "path": "Environment/Courtyard/CourtyardGate/Kapi_Right",
+        "openLocalY": 90,
+        "closedLocalEuler": [
+          0,
+          0,
+          0
+        ],
+        "staticFlag": false,
+        "samples": 19,
+        "collisions": []
+      }
+    ],
+    "cameraClearanceRadius": 0.25,
+    "cameraObstacles": []
+  },
+  "characterPreservation": {
+    "characterComparisons": [
+      {
+        "name": "Player",
+        "oldChildren": 11,
+        "currentChildren": 12
+      },
+      {
+        "name": "Guardian1",
+        "oldChildren": 11,
+        "currentChildren": 11
+      },
+      {
+        "name": "GuardianR",
+        "oldChildren": 11,
+        "currentChildren": 11
+      },
+      {
+        "name": "DGuilty",
+        "oldChildren": 9,
+        "currentChildren": 9
+      },
+      {
+        "name": "KGuilty",
+        "oldChildren": 9,
+        "currentChildren": 9
+      },
+      {
+        "name": "Guilty",
+        "oldChildren": 9,
+        "currentChildren": 9
+      }
+    ],
+    "appearanceMismatches": [],
+    "newActorDoorChecks": [
+      {
+        "cell": "Cell_04",
+        "samples": 19,
+        "collisions": []
+      },
+      {
+        "cell": "Cell_05",
+        "samples": 19,
+        "collisions": []
+      }
+    ],
+    "newSpawnChecks": [
+      {
+        "name": "GuiltyGreenSpawnPoint",
+        "obstacles": []
+      },
+      {
+        "name": "GuiltyGreen02SpawnPoint",
+        "obstacles": []
+      }
+    ],
+    "camera": {
+      "orthographic": false,
+      "fov": 68,
+      "parent": "Cameras",
+      "playerChild": false,
+      "cameraTargetExists": true
+    },
+    "roots": [
+      "Environment",
+      "Characters",
+      "Waypoints",
+      "Lighting",
+      "Cameras",
+      "GameplayPoints"
+    ],
+    "saved": true
+  },
+  "userAddedCharacters": {
+    "extraCharacters": [
+      {
+        "name": "GuiltyGreen",
+        "oldY": 0.06600189,
+        "newY": 1.07954419,
+        "xPreserved": true,
+        "zPreserved": true,
+        "newParent": "Characters/Prisoners"
+      },
+      {
+        "name": "GuiltyGreen (1)",
+        "oldY": 0.06600189,
+        "newY": 1.07954419,
+        "xPreserved": true,
+        "zPreserved": true,
+        "newParent": "Characters/Prisoners"
+      }
+    ],
+    "collisions": [],
+    "userPlayerControllerPreserved": true
+  },
+  "runtimeScriptsWrittenByAgent": 0,
+  "userPlayerControllerPreserved": true,
+  "navMeshBaked": false,
+  "finalConsole": {
+    "errors": 0,
+    "warnings": 0
+  }
+}

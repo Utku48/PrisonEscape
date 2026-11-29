@@ -1,0 +1,2476 @@
+{
+    "scene":  "Assets/Scenes/Prison_Level01_V2.unity",
+    "backupScene":  "Assets/Scenes/Backups/Prison_Level01_V2_BeforeMovement_Optimization.unity",
+    "scriptBackup":  "Backups/MovementOptimization/PlayerController.before_20261129_174000.cs.txt",
+    "before":  {
+                   "scene":  "Assets/Scenes/Prison_Level01_V2.unity",
+                   "backup":  "Assets/Scenes/Backups/Prison_Level01_V2_BeforeMovement_Optimization.unity",
+                   "gameObjects":  740,
+                   "renderers":  504,
+                   "colliders":  191,
+                   "meshColliders":  0,
+                   "lights":  8,
+                   "triangles":  270874,
+                   "uniqueMaterials":  65,
+                   "drawCallsEditor":  2795,
+                   "batchesEditor":  2795,
+                   "labels":  [
+                                  {
+                                      "path":  "Environment/Cells/Cell_01/Decorations/Cell_Number",
+                                      "mesh":  "WorldSign_01"
+                                  },
+                                  {
+                                      "path":  "Environment/Cells/Cell_02/Decorations/Cell_Number",
+                                      "mesh":  "WorldSign_02"
+                                  },
+                                  {
+                                      "path":  "Environment/Cells/Cell_03/Decorations/Cell_Number",
+                                      "mesh":  "WorldSign_03"
+                                  },
+                                  {
+                                      "path":  "Environment/Cells/Cell_04/Decorations/Cell_Number",
+                                      "mesh":  "WorldSign_04"
+                                  },
+                                  {
+                                      "path":  "Environment/Cells/Cell_05/Decorations/Cell_Number",
+                                      "mesh":  "WorldSign_05"
+                                  },
+                                  {
+                                      "path":  "Environment/Cells/Cell_06/Decorations/Cell_Number",
+                                      "mesh":  "WorldSign_06"
+                                  },
+                                  {
+                                      "path":  "Environment/GuardRoom/Floor_Room_Label",
+                                      "mesh":  "WorldSign_09"
+                                  },
+                                  {
+                                      "path":  "Environment/GuardRoom/DoorAssembly/Room_Door_Sign/Text",
+                                      "mesh":  "WorldSign_10"
+                                  },
+                                  {
+                                      "path":  "Environment/WardenRoom/Floor_Room_Label",
+                                      "mesh":  "WorldSign_11"
+                                  },
+                                  {
+                                      "path":  "Environment/WardenRoom/Warden_Reserved_Label",
+                                      "mesh":  "WorldSign_12"
+                                  },
+                                  {
+                                      "path":  "Environment/WardenRoom/DoorAssembly/Room_Door_Sign/Text",
+                                      "mesh":  "WorldSign_13"
+                                  },
+                                  {
+                                      "path":  "Environment/Courtyard/Courtyard_Floor_Label",
+                                      "mesh":  "WorldSign_14"
+                                  },
+                                  {
+                                      "path":  "Environment/Exit/MainGate/EXIT_Sign",
+                                      "mesh":  "WorldSign_07"
+                                  },
+                                  {
+                                      "path":  "Environment/Decorations/Entry_Floor_Label",
+                                      "mesh":  "WorldSign_16"
+                                  },
+                                  {
+                                      "path":  "Environment/Decorations/Cell_Block_Label",
+                                      "mesh":  "WorldSign_17"
+                                  },
+                                  {
+                                      "path":  "Environment/Decorations/Exit_Direction/Text",
+                                      "mesh":  "WorldSign_19"
+                                  }
+                              ],
+                   "doors":  [
+                                 {
+                                     "path":  "Environment/Cells/Cell_01/Kapi",
+                                     "position":  [
+                                                      -1.25,
+                                                      0.078,
+                                                      0.06
+                                                  ],
+                                     "rotation":  [
+                                                      0,
+                                                      0,
+                                                      0
+                                                  ],
+                                     "scale":  [
+                                                   1,
+                                                   1,
+                                                   1
+                                               ],
+                                     "collider":  {
+                                                      "center":  [
+                                                                     1.25,
+                                                                     1.52,
+                                                                     0
+                                                                 ],
+                                                      "size":  [
+                                                                   2.5,
+                                                                   3.04,
+                                                                   0.12
+                                                               ]
+                                                  },
+                                     "isStatic":  false
+                                 },
+                                 {
+                                     "path":  "Environment/Cells/Cell_02/Kapi",
+                                     "position":  [
+                                                      -1.25,
+                                                      0.078,
+                                                      0.06
+                                                  ],
+                                     "rotation":  [
+                                                      0,
+                                                      0,
+                                                      0
+                                                  ],
+                                     "scale":  [
+                                                   1,
+                                                   1,
+                                                   1
+                                               ],
+                                     "collider":  {
+                                                      "center":  [
+                                                                     1.25,
+                                                                     1.52,
+                                                                     0
+                                                                 ],
+                                                      "size":  [
+                                                                   2.5,
+                                                                   3.04,
+                                                                   0.12
+                                                               ]
+                                                  },
+                                     "isStatic":  false
+                                 },
+                                 {
+                                     "path":  "Environment/Cells/Cell_03/Kapi",
+                                     "position":  [
+                                                      -1.25,
+                                                      0.078,
+                                                      0.06
+                                                  ],
+                                     "rotation":  [
+                                                      0,
+                                                      0,
+                                                      0
+                                                  ],
+                                     "scale":  [
+                                                   1,
+                                                   1,
+                                                   1
+                                               ],
+                                     "collider":  {
+                                                      "center":  [
+                                                                     1.25,
+                                                                     1.52,
+                                                                     0
+                                                                 ],
+                                                      "size":  [
+                                                                   2.5,
+                                                                   3.04,
+                                                                   0.12
+                                                               ]
+                                                  },
+                                     "isStatic":  false
+                                 },
+                                 {
+                                     "path":  "Environment/Cells/Cell_04/Kapi",
+                                     "position":  [
+                                                      -1.25,
+                                                      0.078,
+                                                      0.06
+                                                  ],
+                                     "rotation":  [
+                                                      0,
+                                                      0,
+                                                      0
+                                                  ],
+                                     "scale":  [
+                                                   1,
+                                                   1,
+                                                   1
+                                               ],
+                                     "collider":  {
+                                                      "center":  [
+                                                                     1.25,
+                                                                     1.52,
+                                                                     0
+                                                                 ],
+                                                      "size":  [
+                                                                   2.5,
+                                                                   3.04,
+                                                                   0.12
+                                                               ]
+                                                  },
+                                     "isStatic":  false
+                                 },
+                                 {
+                                     "path":  "Environment/Cells/Cell_05/Kapi",
+                                     "position":  [
+                                                      -1.25,
+                                                      0.078,
+                                                      0.06
+                                                  ],
+                                     "rotation":  [
+                                                      0,
+                                                      0,
+                                                      0
+                                                  ],
+                                     "scale":  [
+                                                   1,
+                                                   1,
+                                                   1
+                                               ],
+                                     "collider":  {
+                                                      "center":  [
+                                                                     1.25,
+                                                                     1.52,
+                                                                     0
+                                                                 ],
+                                                      "size":  [
+                                                                   2.5,
+                                                                   3.04,
+                                                                   0.12
+                                                               ]
+                                                  },
+                                     "isStatic":  false
+                                 },
+                                 {
+                                     "path":  "Environment/Cells/Cell_06/Kapi",
+                                     "position":  [
+                                                      -1.25,
+                                                      0.078,
+                                                      0.06
+                                                  ],
+                                     "rotation":  [
+                                                      0,
+                                                      0,
+                                                      0
+                                                  ],
+                                     "scale":  [
+                                                   1,
+                                                   1,
+                                                   1
+                                               ],
+                                     "collider":  {
+                                                      "center":  [
+                                                                     1.25,
+                                                                     1.52,
+                                                                     0
+                                                                 ],
+                                                      "size":  [
+                                                                   2.5,
+                                                                   3.04,
+                                                                   0.12
+                                                               ]
+                                                  },
+                                     "isStatic":  false
+                                 },
+                                 {
+                                     "path":  "Environment/GuardRoom/DoorAssembly/Kapi",
+                                     "position":  [
+                                                      -1.25,
+                                                      0.078,
+                                                      0.06
+                                                  ],
+                                     "rotation":  [
+                                                      0,
+                                                      0,
+                                                      0
+                                                  ],
+                                     "scale":  [
+                                                   1,
+                                                   1,
+                                                   1
+                                               ],
+                                     "collider":  {
+                                                      "center":  [
+                                                                     1.25,
+                                                                     1.52,
+                                                                     0
+                                                                 ],
+                                                      "size":  [
+                                                                   2.5,
+                                                                   3.04,
+                                                                   0.12
+                                                               ]
+                                                  },
+                                     "isStatic":  false
+                                 },
+                                 {
+                                     "path":  "Environment/WardenRoom/DoorAssembly/Kapi",
+                                     "position":  [
+                                                      1.25,
+                                                      0.078,
+                                                      0.06
+                                                  ],
+                                     "rotation":  [
+                                                      0,
+                                                      0,
+                                                      0
+                                                  ],
+                                     "scale":  [
+                                                   1,
+                                                   1,
+                                                   1
+                                               ],
+                                     "collider":  {
+                                                      "center":  [
+                                                                     -1.25,
+                                                                     1.52,
+                                                                     0
+                                                                 ],
+                                                      "size":  [
+                                                                   2.5,
+                                                                   3.04,
+                                                                   0.12
+                                                               ]
+                                                  },
+                                     "isStatic":  false
+                                 },
+                                 {
+                                     "path":  "Environment/Courtyard/CourtyardGate/Kapi_Left",
+                                     "position":  [
+                                                      -1.7,
+                                                      0.078,
+                                                      0
+                                                  ],
+                                     "rotation":  [
+                                                      0,
+                                                      0,
+                                                      0
+                                                  ],
+                                     "scale":  [
+                                                   1,
+                                                   1,
+                                                   1
+                                               ],
+                                     "collider":  {
+                                                      "center":  [
+                                                                     0.84,
+                                                                     1.52,
+                                                                     0
+                                                                 ],
+                                                      "size":  [
+                                                                   1.68,
+                                                                   3.04,
+                                                                   0.12
+                                                               ]
+                                                  },
+                                     "isStatic":  false
+                                 },
+                                 {
+                                     "path":  "Environment/Courtyard/CourtyardGate/Kapi_Right",
+                                     "position":  [
+                                                      1.7,
+                                                      0.078,
+                                                      0
+                                                  ],
+                                     "rotation":  [
+                                                      0,
+                                                      0,
+                                                      0
+                                                  ],
+                                     "scale":  [
+                                                   1,
+                                                   1,
+                                                   1
+                                               ],
+                                     "collider":  {
+                                                      "center":  [
+                                                                     -0.84,
+                                                                     1.52,
+                                                                     0
+                                                                 ],
+                                                      "size":  [
+                                                                   1.68,
+                                                                   3.04,
+                                                                   0.12
+                                                               ]
+                                                  },
+                                     "isStatic":  false
+                                 },
+                                 {
+                                     "path":  "Environment/Exit/MainGate/Kapi_Left",
+                                     "position":  [
+                                                      -1.7,
+                                                      0.078,
+                                                      0
+                                                  ],
+                                     "rotation":  [
+                                                      0,
+                                                      0,
+                                                      0
+                                                  ],
+                                     "scale":  [
+                                                   1,
+                                                   1,
+                                                   1
+                                               ],
+                                     "collider":  {
+                                                      "center":  [
+                                                                     0.84,
+                                                                     1.52,
+                                                                     0
+                                                                 ],
+                                                      "size":  [
+                                                                   1.68,
+                                                                   3.04,
+                                                                   0.12
+                                                               ]
+                                                  },
+                                     "isStatic":  false
+                                 },
+                                 {
+                                     "path":  "Environment/Exit/MainGate/Kapi_Right",
+                                     "position":  [
+                                                      1.7,
+                                                      0.078,
+                                                      0
+                                                  ],
+                                     "rotation":  [
+                                                      0,
+                                                      0,
+                                                      0
+                                                  ],
+                                     "scale":  [
+                                                   1,
+                                                   1,
+                                                   1
+                                               ],
+                                     "collider":  {
+                                                      "center":  [
+                                                                     -0.84,
+                                                                     1.52,
+                                                                     0
+                                                                 ],
+                                                      "size":  [
+                                                                   1.68,
+                                                                   3.04,
+                                                                   0.12
+                                                               ]
+                                                  },
+                                     "isStatic":  false
+                                 }
+                             ],
+                   "player":  {
+                                  "position":  [
+                                                   -5.90000057,
+                                                   1.07954419,
+                                                   -7.09999943
+                                               ],
+                                  "rigidbody":  {
+                                                    "gravity":  true,
+                                                    "kinematic":  false,
+                                                    "interpolation":  "None",
+                                                    "collision":  "Discrete",
+                                                    "constraints":  "FreezeRotation"
+                                                },
+                                  "capsule":  {
+                                                  "center":  [
+                                                                 0,
+                                                                 0,
+                                                                 0
+                                                             ],
+                                                  "height":  2,
+                                                  "radius":  0.5
+                                              }
+                              },
+                   "props":  [
+                                 {
+                                     "name":  "guard-desk",
+                                     "parts":  [
+                                                   {
+                                                       "slot":  0,
+                                                       "material":  "Steel_Dark_39737232393fcbf46ba06757663798ee",
+                                                       "triangles":  1200,
+                                                       "min":  [
+                                                                   -1,
+                                                                   0,
+                                                                   -0.38
+                                                               ],
+                                                       "max":  [
+                                                                   1,
+                                                                   0.725,
+                                                                   0.38
+                                                               ]
+                                                   },
+                                                   {
+                                                       "slot":  1,
+                                                       "material":  "Laminate_39737232393fcbf46ba06757663798ee",
+                                                       "triangles":  14700,
+                                                       "min":  [
+                                                                   -1,
+                                                                   0.72,
+                                                                   -0.4
+                                                               ],
+                                                       "max":  [
+                                                                   1,
+                                                                   0.7900001,
+                                                                   0.4
+                                                               ]
+                                                   },
+                                                   {
+                                                       "slot":  2,
+                                                       "material":  "Plastic_Black_39737232393fcbf46ba06757663798ee",
+                                                       "triangles":  4636,
+                                                       "min":  [
+                                                                   -0.893637,
+                                                                   0,
+                                                                   -0.312082
+                                                               ],
+                                                       "max":  [
+                                                                   0.893637,
+                                                                   1.281,
+                                                                   1.060317
+                                                               ]
+                                                   },
+                                                   {
+                                                       "slot":  3,
+                                                       "material":  "Screen_CCTV_39737232393fcbf46ba06757663798ee",
+                                                       "triangles":  36,
+                                                       "min":  [
+                                                                   -0.864425,
+                                                                   0.941,
+                                                                   -0.245392
+                                                               ],
+                                                       "max":  [
+                                                                   0.8644251,
+                                                                   1.26100016,
+                                                                   -0.0756700039
+                                                               ]
+                                                   },
+                                                   {
+                                                       "slot":  4,
+                                                       "material":  "Seat_Fabric_39737232393fcbf46ba06757663798ee",
+                                                       "triangles":  600,
+                                                       "min":  [
+                                                                   -0.25,
+                                                                   0.440000057,
+                                                                   0.51
+                                                               ],
+                                                       "max":  [
+                                                                   0.25,
+                                                                   1.05,
+                                                                   1.06
+                                                               ]
+                                                   },
+                                                   {
+                                                       "slot":  5,
+                                                       "material":  "Chrome_39737232393fcbf46ba06757663798ee",
+                                                       "triangles":  56,
+                                                       "min":  [
+                                                                   -0.024373,
+                                                                   0.0600000024,
+                                                                   0.725
+                                                               ],
+                                                       "max":  [
+                                                                   0.024373,
+                                                                   0.44,
+                                                                   0.775
+                                                               ]
+                                                   }
+                                               ]
+                                 },
+                                 {
+                                     "name":  "perimeter-fence_OpenRail",
+                                     "parts":  [
+                                                   {
+                                                       "slot":  0,
+                                                       "material":  "Galv_e723d518b31e6034e84d93f3e327130c",
+                                                       "triangles":  40,
+                                                       "min":  [
+                                                                   -1.5,
+                                                                   0.0828809738,
+                                                                   0.0279999971
+                                                               ],
+                                                       "max":  [
+                                                                   1.5,
+                                                                   3.260923,
+                                                                   0.072
+                                                               ]
+                                                   },
+                                                   {
+                                                       "slot":  2,
+                                                       "material":  "Razor_e723d518b31e6034e84d93f3e327130c",
+                                                       "triangles":  6310,
+                                                       "min":  [
+                                                                   -1.505655,
+                                                                   3.40762186,
+                                                                   0.107976973
+                                                               ],
+                                                       "max":  [
+                                                                   1.505655,
+                                                                   4.093999,
+                                                                   0.644
+                                                               ]
+                                                   }
+                                               ]
+                                 }
+                             ]
+               },
+    "after":  {
+                  "gameObjects":  568,
+                  "renderers":  341,
+                  "colliders":  187,
+                  "meshColliders":  0,
+                  "lights":  4,
+                  "triangles":  148360,
+                  "uniqueMaterials":  61,
+                  "staticRenderers":  245,
+                  "remainingLabels":  [
+                                          "Cell_Number / WorldSign_01",
+                                          "Cell_Number / WorldSign_02",
+                                          "Cell_Number / WorldSign_03",
+                                          "Cell_Number / WorldSign_04",
+                                          "Cell_Number / WorldSign_05",
+                                          "Cell_Number / WorldSign_06"
+                                      ],
+                  "drawCallsEditor":  1376,
+                  "batchesEditor":  1376
+              },
+    "changes":  {
+                    "removed":  [
+                                    {
+                                        "path":  "Environment/GuardRoom/Floor_Room_Label",
+                                        "reason":  "CELL disindaki dekoratif yazi / tabela",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/GuardRoom/DoorAssembly/Room_Door_Sign",
+                                        "reason":  "CELL disindaki dekoratif yazi / tabela",
+                                        "objects":  3
+                                    },
+                                    {
+                                        "path":  "Environment/WardenRoom/Floor_Room_Label",
+                                        "reason":  "CELL disindaki dekoratif yazi / tabela",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/WardenRoom/Warden_Reserved_Label",
+                                        "reason":  "CELL disindaki dekoratif yazi / tabela",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/WardenRoom/DoorAssembly/Room_Door_Sign",
+                                        "reason":  "CELL disindaki dekoratif yazi / tabela",
+                                        "objects":  3
+                                    },
+                                    {
+                                        "path":  "Environment/Courtyard/Courtyard_Floor_Label",
+                                        "reason":  "CELL disindaki dekoratif yazi / tabela",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Exit/MainGate/EXIT_Sign",
+                                        "reason":  "CELL disindaki dekoratif yazi / tabela",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Decorations/Entry_Floor_Label",
+                                        "reason":  "CELL disindaki dekoratif yazi / tabela",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Decorations/Cell_Block_Label",
+                                        "reason":  "CELL disindaki dekoratif yazi / tabela",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Decorations/Exit_Direction",
+                                        "reason":  "CELL disindaki dekoratif yazi / tabela",
+                                        "objects":  3
+                                    },
+                                    {
+                                        "path":  "Environment/Decorations/SecurityCamera_02",
+                                        "reason":  "Fazladan dekoratif guvenlik kamerasi",
+                                        "objects":  5
+                                    },
+                                    {
+                                        "path":  "Environment/Decorations/SecurityCamera_03",
+                                        "reason":  "Fazladan dekoratif guvenlik kamerasi",
+                                        "objects":  5
+                                    },
+                                    {
+                                        "path":  "Environment/Courtyard/Basketball_Hoop/Net_Strand",
+                                        "reason":  "Kucuk dekoratif basketbol agi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Courtyard/Basketball_Hoop/Net_Strand",
+                                        "reason":  "Kucuk dekoratif basketbol agi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Courtyard/Basketball_Hoop/Net_Strand",
+                                        "reason":  "Kucuk dekoratif basketbol agi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Courtyard/Basketball_Hoop/Net_Strand",
+                                        "reason":  "Kucuk dekoratif basketbol agi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Courtyard/Basketball_Hoop/Net_Strand",
+                                        "reason":  "Kucuk dekoratif basketbol agi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Courtyard/Basketball_Hoop/Net_Strand",
+                                        "reason":  "Kucuk dekoratif basketbol agi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Courtyard/Basketball_Hoop/Net_Strand",
+                                        "reason":  "Kucuk dekoratif basketbol agi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Courtyard/Basketball_Hoop/Net_Strand",
+                                        "reason":  "Kucuk dekoratif basketbol agi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Lighting/Corridor_Lamp_01",
+                                        "reason":  "Fazladan isik / kucuk armatur",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Lighting/Fixture",
+                                        "reason":  "Fazladan isik / kucuk armatur",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Lighting/Diffuser",
+                                        "reason":  "Fazladan isik / kucuk armatur",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Lighting/Corridor_Lamp_03",
+                                        "reason":  "Fazladan isik / kucuk armatur",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Lighting/Fixture",
+                                        "reason":  "Fazladan isik / kucuk armatur",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Lighting/Diffuser",
+                                        "reason":  "Fazladan isik / kucuk armatur",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Lighting/Corridor_Lamp_05",
+                                        "reason":  "Fazladan isik / kucuk armatur",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Lighting/Fixture",
+                                        "reason":  "Fazladan isik / kucuk armatur",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Lighting/Diffuser",
+                                        "reason":  "Fazladan isik / kucuk armatur",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Lighting/Corridor_Lamp_07",
+                                        "reason":  "Fazladan isik / kucuk armatur",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Walls/Lighting_Support_Beam_01",
+                                        "reason":  "Kaldirilan armaturun tekrarlanan destek kirişi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Walls/Lighting_Support_Beam_03",
+                                        "reason":  "Kaldirilan armaturun tekrarlanan destek kirişi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Walls/Lighting_Support_Beam_05",
+                                        "reason":  "Kaldirilan armaturun tekrarlanan destek kirişi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Walls/Lighting_Support_Beam_07",
+                                        "reason":  "Kaldirilan armaturun tekrarlanan destek kirişi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Jamb_-1",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/EdgePost",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Jamb_1",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/EdgePost",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_01/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Jamb_-1",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/EdgePost",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Jamb_1",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/EdgePost",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_02/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Jamb_-1",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/EdgePost",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Jamb_1",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/EdgePost",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_03/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Jamb_-1",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/EdgePost",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Jamb_1",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/EdgePost",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_04/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Jamb_-1",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/EdgePost",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Jamb_1",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/EdgePost",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_05/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Jamb_-1",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/EdgePost",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Jamb_1",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/EdgePost",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Rail",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    },
+                                    {
+                                        "path":  "Environment/Cells/Cell_06/DoorFrame/Fixed_Bar",
+                                        "reason":  "Sabit hucre parmakliklari ortak meshte birlestirildi",
+                                        "objects":  1
+                                    }
+                                ],
+                    "labelsRemoved":  10,
+                    "fencePanelsSimplified":  14,
+                    "desksSimplified":  2,
+                    "frameVisualsCombined":  132,
+                    "smallShadowCastersDisabled":  27,
+                    "sharedMaterialsInstancingEnabled":  44,
+                    "staticGeometryOnlyCombined":  true
+                },
+    "integrity":  {
+                      "mismatches":  [
+
+                                     ],
+                      "preservedDoorPivots":  12,
+                      "preservedPointNodes":  48,
+                      "actorNodes":  85,
+                      "authorizedCameraTargetY":  1.35,
+                      "settings":  {
+                                       "speed":  5,
+                                       "turnSpeed":  10,
+                                       "gravity":  true,
+                                       "kinematic":  false,
+                                       "interpolation":  "Interpolate",
+                                       "collisionDetection":  "ContinuousDynamic",
+                                       "constraints":  "80",
+                                       "capsuleHeight":  2,
+                                       "capsuleRadius":  0.5,
+                                       "capsuleCount":  1,
+                                       "cameraDistance":  4,
+                                       "cameraHeight":  1.6,
+                                       "sensitivity":  3,
+                                       "smoothTime":  0.08,
+                                       "minPitch":  -15,
+                                       "maxPitch":  60,
+                                       "mask":  512,
+                                       "perspective":  true,
+                                       "fov":  68,
+                                       "cameraParent":  "Cameras"
+                                   },
+                      "saved":  true,
+                      "playing":  false
+                  },
+    "movementTests":  {
+                          "movementCases":  [
+                                                {
+                                                    "cameraYaw":  0,
+                                                    "input":  [
+                                                                  0,
+                                                                  1
+                                                              ],
+                                                    "velocity":  [
+                                                                     0,
+                                                                     -3,
+                                                                     5
+                                                                 ],
+                                                    "horizontalSpeed":  5,
+                                                    "expectedDirectionError":  0,
+                                                    "verticalPreserved":  true
+                                                },
+                                                {
+                                                    "cameraYaw":  0,
+                                                    "input":  [
+                                                                  0,
+                                                                  -1
+                                                              ],
+                                                    "velocity":  [
+                                                                     0,
+                                                                     -3,
+                                                                     -5
+                                                                 ],
+                                                    "horizontalSpeed":  5,
+                                                    "expectedDirectionError":  0,
+                                                    "verticalPreserved":  true
+                                                },
+                                                {
+                                                    "cameraYaw":  0,
+                                                    "input":  [
+                                                                  -1,
+                                                                  0
+                                                              ],
+                                                    "velocity":  [
+                                                                     -5,
+                                                                     -3,
+                                                                     0
+                                                                 ],
+                                                    "horizontalSpeed":  5,
+                                                    "expectedDirectionError":  0,
+                                                    "verticalPreserved":  true
+                                                },
+                                                {
+                                                    "cameraYaw":  0,
+                                                    "input":  [
+                                                                  1,
+                                                                  0
+                                                              ],
+                                                    "velocity":  [
+                                                                     5,
+                                                                     -3,
+                                                                     0
+                                                                 ],
+                                                    "horizontalSpeed":  5,
+                                                    "expectedDirectionError":  0,
+                                                    "verticalPreserved":  true
+                                                },
+                                                {
+                                                    "cameraYaw":  0,
+                                                    "input":  [
+                                                                  1,
+                                                                  1
+                                                              ],
+                                                    "velocity":  [
+                                                                     3.535534,
+                                                                     -3,
+                                                                     3.535534
+                                                                 ],
+                                                    "horizontalSpeed":  5,
+                                                    "expectedDirectionError":  0,
+                                                    "verticalPreserved":  true
+                                                },
+                                                {
+                                                    "cameraYaw":  90,
+                                                    "input":  [
+                                                                  0,
+                                                                  1
+                                                              ],
+                                                    "velocity":  [
+                                                                     5,
+                                                                     -3,
+                                                                     -1.45890624E-07
+                                                                 ],
+                                                    "horizontalSpeed":  5,
+                                                    "expectedDirectionError":  6.514854E-07,
+                                                    "verticalPreserved":  true
+                                                },
+                                                {
+                                                    "cameraYaw":  90,
+                                                    "input":  [
+                                                                  0,
+                                                                  -1
+                                                              ],
+                                                    "velocity":  [
+                                                                     -5,
+                                                                     -3,
+                                                                     1.45890624E-07
+                                                                 ],
+                                                    "horizontalSpeed":  5,
+                                                    "expectedDirectionError":  6.514854E-07,
+                                                    "verticalPreserved":  true
+                                                },
+                                                {
+                                                    "cameraYaw":  90,
+                                                    "input":  [
+                                                                  -1,
+                                                                  0
+                                                              ],
+                                                    "velocity":  [
+                                                                     1.11758709E-07,
+                                                                     -3,
+                                                                     5
+                                                                 ],
+                                                    "horizontalSpeed":  5,
+                                                    "expectedDirectionError":  6.287248E-07,
+                                                    "verticalPreserved":  true
+                                                },
+                                                {
+                                                    "cameraYaw":  90,
+                                                    "input":  [
+                                                                  1,
+                                                                  0
+                                                              ],
+                                                    "velocity":  [
+                                                                     -1.11758709E-07,
+                                                                     -3,
+                                                                     -5
+                                                                 ],
+                                                    "horizontalSpeed":  5,
+                                                    "expectedDirectionError":  6.287248E-07,
+                                                    "verticalPreserved":  true
+                                                },
+                                                {
+                                                    "cameraYaw":  90,
+                                                    "input":  [
+                                                                  1,
+                                                                  1
+                                                              ],
+                                                    "velocity":  [
+                                                                     3.535534,
+                                                                     -3,
+                                                                     -3.535534
+                                                                 ],
+                                                    "horizontalSpeed":  5,
+                                                    "expectedDirectionError":  4.76837158E-07,
+                                                    "verticalPreserved":  true
+                                                },
+                                                {
+                                                    "cameraYaw":  180,
+                                                    "input":  [
+                                                                  0,
+                                                                  1
+                                                              ],
+                                                    "velocity":  [
+                                                                     -4.3711384E-07,
+                                                                     -3,
+                                                                     -5
+                                                                 ],
+                                                    "horizontalSpeed":  5,
+                                                    "expectedDirectionError":  5.684342E-14,
+                                                    "verticalPreserved":  true
+                                                },
+                                                {
+                                                    "cameraYaw":  180,
+                                                    "input":  [
+                                                                  0,
+                                                                  -1
+                                                              ],
+                                                    "velocity":  [
+                                                                     4.3711384E-07,
+                                                                     -3,
+                                                                     5
+                                                                 ],
+                                                    "horizontalSpeed":  5,
+                                                    "expectedDirectionError":  5.684342E-14,
+                                                    "verticalPreserved":  true
+                                                },
+                                                {
+                                                    "cameraYaw":  180,
+                                                    "input":  [
+                                                                  -1,
+                                                                  0
+                                                              ],
+                                                    "velocity":  [
+                                                                     5,
+                                                                     -3,
+                                                                     -4.371138E-07
+                                                                 ],
+                                                    "horizontalSpeed":  5,
+                                                    "expectedDirectionError":  8.526513E-14,
+                                                    "verticalPreserved":  true
+                                                },
+                                                {
+                                                    "cameraYaw":  180,
+                                                    "input":  [
+                                                                  1,
+                                                                  0
+                                                              ],
+                                                    "velocity":  [
+                                                                     -5,
+                                                                     -3,
+                                                                     4.371138E-07
+                                                                 ],
+                                                    "horizontalSpeed":  5,
+                                                    "expectedDirectionError":  8.526513E-14,
+                                                    "verticalPreserved":  true
+                                                },
+                                                {
+                                                    "cameraYaw":  180,
+                                                    "input":  [
+                                                                  1,
+                                                                  1
+                                                              ],
+                                                    "velocity":  [
+                                                                     -3.53553414,
+                                                                     -3,
+                                                                     -3.53553343
+                                                                 ],
+                                                    "horizontalSpeed":  5,
+                                                    "expectedDirectionError":  0,
+                                                    "verticalPreserved":  true
+                                                }
+                                            ],
+                          "verticalVelocity":  {
+                                                   "before":  -3,
+                                                   "after":  -3.1962,
+                                                   "gravityContinues":  true
+                                               },
+                          "smoothTurning":  {
+                                                "initialYaw":  0,
+                                                "afterOneStep":  17.9999981,
+                                                "smoothNotInstant":  true
+                                            },
+                          "idle":  {
+                                       "rotationError":  0,
+                                       "horizontalSpeed":  0
+                                   },
+                          "collisionTests":  [
+                                                 {
+                                                     "obstacle":  "wall",
+                                                     "simulatedSeconds":  2.99999881,
+                                                     "playerZ":  2.225,
+                                                     "allowedMaxZ":  2.225,
+                                                     "blocked":  true,
+                                                     "floorY":  1.00000012
+                                                 },
+                                                 {
+                                                     "obstacle":  "closed_kinematic_door",
+                                                     "simulatedSeconds":  2.99999881,
+                                                     "playerZ":  2.43999982,
+                                                     "allowedMaxZ":  2.44,
+                                                     "blocked":  true,
+                                                     "floorY":  1.00000012
+                                                 }
+                                             ],
+                          "sceneUnchanged":  "Assets/Scenes/Prison_Level01_V2.unity"
+                      },
+    "cameraTests":  {
+                        "cases":  [
+                                      {
+                                          "name":  "cell_back_wall",
+                                          "requestedDistance":  4.308132,
+                                          "correctedDistance":  3.04339552,
+                                          "cameraOverlaps":  0,
+                                          "lineOfSightClear":  true,
+                                          "clamped":  true
+                                      },
+                                      {
+                                          "name":  "closed_cell_door",
+                                          "requestedDistance":  4.03112936,
+                                          "correctedDistance":  0.675837,
+                                          "cameraOverlaps":  0,
+                                          "lineOfSightClear":  true,
+                                          "clamped":  true
+                                      },
+                                      {
+                                          "name":  "cell_side_wall",
+                                          "requestedDistance":  4.03112936,
+                                          "correctedDistance":  2.43945575,
+                                          "cameraOverlaps":  0,
+                                          "lineOfSightClear":  true,
+                                          "clamped":  true
+                                      },
+                                      {
+                                          "name":  "corridor_free",
+                                          "requestedDistance":  4.30813169,
+                                          "correctedDistance":  4.30813169,
+                                          "cameraOverlaps":  0,
+                                          "lineOfSightClear":  true,
+                                          "clamped":  false
+                                      },
+                                      {
+                                          "name":  "player_layer_ignored",
+                                          "ignored":  true
+                                      }
+                                  ],
+                        "smoothRecovery":  {
+                                               "deltaTime":  0.0260812,
+                                               "initialDistance":  1.04403067,
+                                               "firstDistance":  1.48610866,
+                                               "normalDistance":  4.30813169,
+                                               "finalDistance":  4.308131,
+                                               "gradual":  true
+                                           },
+                        "cornerSafety":  {
+                                             "cameraOverlaps":  0,
+                                             "lineOfSightClear":  true
+                                         },
+                        "yawIndependence":  {
+                                                "targetYaw":  180,
+                                                "cameraOrbitYaw":  73,
+                                                "independent":  true
+                                            },
+                        "mainCamera":  {
+                                           "position":  [
+                                                            -8.726136,
+                                                            3.55279469,
+                                                            -7.39973974
+                                                        ],
+                                           "targetDistance":  3.060913,
+                                           "overlaps":  0,
+                                           "perspective":  true
+                                       },
+                        "cursor":  {
+                                       "state":  "Locked",
+                                       "visible":  false
+                                   }
+                    },
+    "followSampling":  {
+                           "movingSamples":  44,
+                           "cameraBackwardSteps":  0,
+                           "maxBackwardStep":  0,
+                           "idleSamples":  46,
+                           "idlePositionRange":  [
+                                                     0,
+                                                     0,
+                                                     0.0001487732
+                                                 ],
+                           "cameraOverlapFrames":  0,
+                           "rbInterpolation":  "Interpolate",
+                           "controllerRestored":  true
+                       },
+    "nearWallTargetAdjustment":  {
+                                     "probeBodyPenetrations":  0,
+                                     "nearWallCases":  [
+                                                           {
+                                                               "targetLocalY":  0.7,
+                                                               "cameraInsideCapsule":  true,
+                                                               "cameraAboveHat":  false,
+                                                               "cameraEnvironmentOverlaps":  0
+                                                           },
+                                                           {
+                                                               "targetLocalY":  1.35,
+                                                               "cameraInsideCapsule":  false,
+                                                               "cameraAboveHat":  true,
+                                                               "cameraEnvironmentOverlaps":  0
+                                                           }
+                                                       ],
+                                     "cameraTargetY":  1.35
+                                 },
+    "finalFraming":  {
+                         "feetViewportY":  0.08725935,
+                         "headViewportY":  0.480575949,
+                         "cameraHeight":  1.6,
+                         "targetLocalY":  1.35
+                     },
+    "navigation":  {
+                       "characters":  [
+                                          {
+                                              "name":  "Player",
+                                              "visualHeight":  2.27424335,
+                                              "visualFloorGap":  0.002000019,
+                                              "capsuleHeight":  2,
+                                              "capsuleRadius":  0.5,
+                                              "collisions":  [
+
+                                                             ]
+                                          },
+                                          {
+                                              "name":  "Guardian1",
+                                              "visualHeight":  2.24911451,
+                                              "visualFloorGap":  0.00199995935,
+                                              "capsuleHeight":  2,
+                                              "capsuleRadius":  0.5,
+                                              "collisions":  [
+
+                                                             ]
+                                          },
+                                          {
+                                              "name":  "GuardianR",
+                                              "visualHeight":  2.28793669,
+                                              "visualFloorGap":  0.00199995935,
+                                              "capsuleHeight":  2,
+                                              "capsuleRadius":  0.5,
+                                              "collisions":  [
+
+                                                             ]
+                                          },
+                                          {
+                                              "name":  "DGuilty",
+                                              "visualHeight":  2.011544,
+                                              "visualFloorGap":  0.002000019,
+                                              "capsuleHeight":  2,
+                                              "capsuleRadius":  0.5,
+                                              "collisions":  [
+
+                                                             ]
+                                          },
+                                          {
+                                              "name":  "KGuilty",
+                                              "visualHeight":  2.011544,
+                                              "visualFloorGap":  0.002000019,
+                                              "capsuleHeight":  2,
+                                              "capsuleRadius":  0.5,
+                                              "collisions":  [
+
+                                                             ]
+                                          },
+                                          {
+                                              "name":  "Guilty",
+                                              "visualHeight":  2.011544,
+                                              "visualFloorGap":  0.002000019,
+                                              "capsuleHeight":  2,
+                                              "capsuleRadius":  0.5,
+                                              "collisions":  [
+
+                                                             ]
+                                          }
+                                      ],
+                       "navigation":  {
+                                          "doorStateDuringTest":  "open",
+                                          "capsuleRadius":  0.6,
+                                          "capsuleHeight":  2.35,
+                                          "gridStep":  0.3,
+                                          "freeNodes":  6380,
+                                          "reachedNodes":  6380,
+                                          "cellEntrances":  [
+                                                                {
+                                                                    "cell":  "Cell_01",
+                                                                    "checkedSamples":  27,
+                                                                    "blocked":  [
+
+                                                                                ]
+                                                                },
+                                                                {
+                                                                    "cell":  "Cell_02",
+                                                                    "checkedSamples":  27,
+                                                                    "blocked":  [
+
+                                                                                ]
+                                                                },
+                                                                {
+                                                                    "cell":  "Cell_03",
+                                                                    "checkedSamples":  27,
+                                                                    "blocked":  [
+
+                                                                                ]
+                                                                },
+                                                                {
+                                                                    "cell":  "Cell_04",
+                                                                    "checkedSamples":  27,
+                                                                    "blocked":  [
+
+                                                                                ]
+                                                                },
+                                                                {
+                                                                    "cell":  "Cell_05",
+                                                                    "checkedSamples":  27,
+                                                                    "blocked":  [
+
+                                                                                ]
+                                                                },
+                                                                {
+                                                                    "cell":  "Cell_06",
+                                                                    "checkedSamples":  27,
+                                                                    "blocked":  [
+
+                                                                                ]
+                                                                }
+                                                            ],
+                                          "targets":  [
+                                                          {
+                                                              "target":  "MainExit",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "GuardRoom",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "WardenRoom",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Canteen",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Courtyard",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Cell_01",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Environment/Cells/Cell_01/InteractionPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Cell_02",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Environment/Cells/Cell_02/InteractionPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Cell_03",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Environment/Cells/Cell_03/InteractionPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Cell_04",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Environment/Cells/Cell_04/InteractionPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Cell_05",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Environment/Cells/Cell_05/InteractionPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Cell_06",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Environment/Cells/Cell_06/InteractionPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Waypoints/Guardian1_Waypoints/Point_01",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Waypoints/Guardian1_Waypoints/Point_02",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Waypoints/Guardian1_Waypoints/Point_03",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Waypoints/Guardian1_Waypoints/Point_04",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Waypoints/GuardianR_Waypoints/Point_01",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Waypoints/GuardianR_Waypoints/Point_02",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Waypoints/GuardianR_Waypoints/Point_03",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Waypoints/GuardianR_Waypoints/Point_04",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Waypoints/Warden_Waypoints/Point_01",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Waypoints/Warden_Waypoints/Point_02",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Waypoints/Warden_Waypoints/Point_03",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "Waypoints/Warden_Waypoints/Point_04",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "GameplayPoints/PlayerSpawnPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "GameplayPoints/Guardian1SpawnPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "GameplayPoints/GuardianRSpawnPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "GameplayPoints/WardenSpawnPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "GameplayPoints/PrisonerSpawnPoints/DGuiltySpawnPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "GameplayPoints/PrisonerSpawnPoints/KGuiltySpawnPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "GameplayPoints/PrisonerSpawnPoints/GuiltySpawnPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "GameplayPoints/PrisonerSpawnPoints/GuiltyGreenSpawnPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "GameplayPoints/PrisonerSpawnPoints/GuiltyGreen02SpawnPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "GameplayPoints/HidingSpots/HidingSpot_01",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "GameplayPoints/HidingSpots/HidingSpot_02",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "GameplayPoints/HidingSpots/HidingSpot_03",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "target":  "GameplayPoints/ExitPoint",
+                                                              "reachable":  true,
+                                                              "colliders":  [
+
+                                                                            ]
+                                                          }
+                                                      ],
+                                          "unreachedExamples":  [
+
+                                                                ]
+                                      },
+                       "allDoorsRestoredClosed":  true,
+                       "runtimeMonoBehaviours":  2,
+                       "missingScripts":  0
+                   },
+    "nativeInputVerification":  {
+                                    "verified":  false,
+                                    "desktopError":  "Computer Use native pipe unavailable (os error 2)",
+                                    "gameViewQueueDeliveredInput":  false,
+                                    "attempt":  {
+                                                    "completed":  true,
+                                                    "source":  "EditorGUIUtility.QueueGameViewInputEvent",
+                                                    "results":  [
+                                                                    {
+                                                                        "test":  "W",
+                                                                        "inputSeen":  false,
+                                                                        "maxHorizontalSpeed":  0,
+                                                                        "delta":  [
+                                                                                      0,
+                                                                                      -0.03399992,
+                                                                                      0
+                                                                                  ],
+                                                                        "orbitYaw":  0,
+                                                                        "mouseAxisMax":  0,
+                                                                        "mouseYawDelta":  0,
+                                                                        "cursor":  "Locked",
+                                                                        "cursorVisible":  false
+                                                                    },
+                                                                    {
+                                                                        "test":  "S",
+                                                                        "inputSeen":  false,
+                                                                        "maxHorizontalSpeed":  0,
+                                                                        "delta":  [
+                                                                                      0,
+                                                                                      -0.03399992,
+                                                                                      0
+                                                                                  ],
+                                                                        "orbitYaw":  0,
+                                                                        "mouseAxisMax":  0,
+                                                                        "mouseYawDelta":  0,
+                                                                        "cursor":  "Locked",
+                                                                        "cursorVisible":  false
+                                                                    },
+                                                                    {
+                                                                        "test":  "A",
+                                                                        "inputSeen":  false,
+                                                                        "maxHorizontalSpeed":  0,
+                                                                        "delta":  [
+                                                                                      0,
+                                                                                      -0.03399992,
+                                                                                      0
+                                                                                  ],
+                                                                        "orbitYaw":  0,
+                                                                        "mouseAxisMax":  0,
+                                                                        "mouseYawDelta":  0,
+                                                                        "cursor":  "Locked",
+                                                                        "cursorVisible":  false
+                                                                    },
+                                                                    {
+                                                                        "test":  "D",
+                                                                        "inputSeen":  false,
+                                                                        "maxHorizontalSpeed":  0,
+                                                                        "delta":  [
+                                                                                      0,
+                                                                                      -0.03399992,
+                                                                                      0
+                                                                                  ],
+                                                                        "orbitYaw":  0,
+                                                                        "mouseAxisMax":  0,
+                                                                        "mouseYawDelta":  0,
+                                                                        "cursor":  "Locked",
+                                                                        "cursorVisible":  false
+                                                                    },
+                                                                    {
+                                                                        "test":  "W+D",
+                                                                        "inputSeen":  false,
+                                                                        "maxHorizontalSpeed":  0,
+                                                                        "delta":  [
+                                                                                      0,
+                                                                                      -0.03399992,
+                                                                                      0
+                                                                                  ],
+                                                                        "orbitYaw":  0,
+                                                                        "mouseAxisMax":  0,
+                                                                        "mouseYawDelta":  0,
+                                                                        "cursor":  "Locked",
+                                                                        "cursorVisible":  false
+                                                                    },
+                                                                    {
+                                                                        "test":  "Mouse_180",
+                                                                        "inputSeen":  false,
+                                                                        "maxHorizontalSpeed":  0,
+                                                                        "delta":  [
+                                                                                      0,
+                                                                                      -0.03399992,
+                                                                                      0
+                                                                                  ],
+                                                                        "orbitYaw":  0,
+                                                                        "mouseAxisMax":  0,
+                                                                        "mouseYawDelta":  0,
+                                                                        "cursor":  "Locked",
+                                                                        "cursorVisible":  false
+                                                                    },
+                                                                    {
+                                                                        "test":  "W_after_mouse",
+                                                                        "inputSeen":  false,
+                                                                        "maxHorizontalSpeed":  0,
+                                                                        "delta":  [
+                                                                                      0,
+                                                                                      -0.03399992,
+                                                                                      0
+                                                                                  ],
+                                                                        "orbitYaw":  0,
+                                                                        "mouseAxisMax":  0,
+                                                                        "mouseYawDelta":  0,
+                                                                        "cursor":  "Locked",
+                                                                        "cursorVisible":  false
+                                                                    },
+                                                                    {
+                                                                        "test":  "Escape",
+                                                                        "inputSeen":  false,
+                                                                        "maxHorizontalSpeed":  0,
+                                                                        "delta":  [
+                                                                                      0,
+                                                                                      -0.03399992,
+                                                                                      0
+                                                                                  ],
+                                                                        "orbitYaw":  0,
+                                                                        "mouseAxisMax":  0,
+                                                                        "mouseYawDelta":  0,
+                                                                        "cursor":  "Locked",
+                                                                        "cursorVisible":  false
+                                                                    },
+                                                                    {
+                                                                        "test":  "Click_relock",
+                                                                        "inputSeen":  false,
+                                                                        "maxHorizontalSpeed":  0,
+                                                                        "delta":  [
+                                                                                      0,
+                                                                                      -0.03399992,
+                                                                                      0
+                                                                                  ],
+                                                                        "orbitYaw":  0,
+                                                                        "mouseAxisMax":  0,
+                                                                        "mouseYawDelta":  0,
+                                                                        "cursor":  "Locked",
+                                                                        "cursorVisible":  false
+                                                                    }
+                                                                ]
+                                                }
+                                },
+    "drawCallMeasurement":  {
+                                "comparableGameViewOnlyMeasurement":  false,
+                                "editorSnapshots":  [
+                                                        2795,
+                                                        1408,
+                                                        1376
+                                                    ],
+                                "note":  "Editor-wide point-in-time snapshots, different views/camera poses; no FPS or draw-call improvement claim."
+                            },
+    "finalConsole":  {
+                         "errors":  0,
+                         "warnings":  0
+                     },
+    "sources":  {
+                    "PlayerController":  "using UnityEngine;\n\n[RequireComponent(typeof(Rigidbody), typeof(CapsuleCollider))]\npublic class PlayerController : MonoBehaviour\n{\n    public float hareketHizi = 5f;\n    public float donusHizi = 10f;\n    public Transform kameraTransformu;\n\n    private Rigidbody fizikGovdesi;\n    private Vector2 hareketGirdisi;\n\n    void Awake()\n    {\n        fizikGovdesi = GetComponent\u003cRigidbody\u003e();\n\n        if (kameraTransformu == null \u0026\u0026 Camera.main != null)\n            kameraTransformu = Camera.main.transform;\n    }\n\n    void Update()\n    {\n        hareketGirdisi.x = Input.GetAxisRaw(\"Horizontal\");\n        hareketGirdisi.y = Input.GetAxisRaw(\"Vertical\");\n    }\n\n    void FixedUpdate()\n    {\n        if (kameraTransformu == null)\n            return;\n\n        Vector3 ileri = kameraTransformu.forward;\n        Vector3 sag = kameraTransformu.right;\n        ileri.y = 0f;\n        sag.y = 0f;\n        ileri.Normalize();\n        sag.Normalize();\n\n        Vector3 hareketYonu = ileri * hareketGirdisi.y + sag * hareketGirdisi.x;\n        hareketYonu = Vector3.ClampMagnitude(hareketYonu, 1f);\n\n        // Dikey hiz yer cekimine birakilir.\n        fizikGovdesi.velocity = new Vector3(\n            hareketYonu.x * hareketHizi,\n            fizikGovdesi.velocity.y,\n            hareketYonu.z * hareketHizi);\n\n        if (hareketYonu.sqrMagnitude \u003e 0.001f)\n        {\n            Quaternion hedefDonus = Quaternion.LookRotation(hareketYonu);\n            fizikGovdesi.MoveRotation(Quaternion.Slerp(\n                fizikGovdesi.rotation,\n                hedefDonus,\n                donusHizi * Time.fixedDeltaTime));\n        }\n    }\n}\n",
+                    "CameraController":  "using UnityEngine;\n\n[RequireComponent(typeof(Camera))]\npublic class CameraController : MonoBehaviour\n{\n    public Transform kameraHedefi;\n    public float kameraMesafesi = 4f;\n    public float kameraYuksekligi = 2f;\n    public float mouseHassasiyeti = 3f;\n    public float takipYumusatmaSuresi = 0.08f;\n    public float minimumDikeyAci = -15f;\n    public float maksimumDikeyAci = 60f;\n\n    public LayerMask engelKatmanlari;\n    public float carpismaYaricapi = 0.25f;\n    public float duvarPayi = 0.08f;\n\n    private float yatayAci;\n    private float dikeyAci;\n    private Vector3 takipHizi;\n\n    void Start()\n    {\n        if (kameraHedefi == null)\n        {\n            Debug.LogWarning(\"CameraTarget referansi atanmamis.\", this);\n            enabled = false;\n            return;\n        }\n\n        yatayAci = transform.eulerAngles.y;\n        dikeyAci = Mathf.Clamp(\n            Mathf.Atan2(kameraYuksekligi, kameraMesafesi) * Mathf.Rad2Deg,\n            minimumDikeyAci, maksimumDikeyAci);\n\n        // Player ve CameraTarget ayni katmanda bulunur.\n        engelKatmanlari \u0026= ~(1 \u003c\u003c kameraHedefi.gameObject.layer);\n        ImleciKilitle();\n    }\n\n    void Update()\n    {\n        if (Input.GetKeyDown(KeyCode.Escape))\n        {\n            Cursor.lockState = CursorLockMode.None;\n            Cursor.visible = true;\n        }\n        else if (Input.GetMouseButtonDown(0))\n        {\n            ImleciKilitle();\n        }\n\n        if (Cursor.lockState != CursorLockMode.Locked)\n            return;\n\n        yatayAci += Input.GetAxis(\"Mouse X\") * mouseHassasiyeti;\n        dikeyAci -= Input.GetAxis(\"Mouse Y\") * mouseHassasiyeti;\n        dikeyAci = Mathf.Clamp(dikeyAci, minimumDikeyAci, maksimumDikeyAci);\n    }\n\n    void LateUpdate()\n    {\n        if (kameraHedefi == null)\n            return;\n\n        Quaternion donus = Quaternion.Euler(dikeyAci, yatayAci, 0f);\n        float yorungeMesafesi = new Vector2(kameraMesafesi, kameraYuksekligi).magnitude;\n        Vector3 istenenKonum = kameraHedefi.position\n            - donus * Vector3.forward * yorungeMesafesi;\n\n        Vector3 hedefKonum = KameraCarpismasiniDuzelt(istenenKonum);\n        Vector3 yumusakKonum = Vector3.SmoothDamp(\n            transform.position, hedefKonum, ref takipHizi,\n            Mathf.Max(0.01f, takipYumusatmaSuresi));\n\n        // Yumusatma da kose veya duvarin arkasina tasmasin.\n        Vector3 guvenliKonum = KameraCarpismasiniDuzelt(yumusakKonum);\n        if ((guvenliKonum - yumusakKonum).sqrMagnitude \u003e 0.0001f)\n            takipHizi = Vector3.zero;\n\n        transform.position = guvenliKonum;\n        Vector3 bakisYonu = kameraHedefi.position - transform.position;\n        if (bakisYonu.sqrMagnitude \u003e 0.001f)\n            transform.rotation = Quaternion.LookRotation(bakisYonu);\n    }\n\n    private Vector3 KameraCarpismasiniDuzelt(Vector3 konum)\n    {\n        Vector3 yon = konum - kameraHedefi.position;\n        float mesafe = yon.magnitude;\n        if (mesafe \u003c 0.001f)\n            return konum;\n\n        RaycastHit carpma;\n        if (Physics.SphereCast(kameraHedefi.position, carpismaYaricapi,\n            yon / mesafe, out carpma, mesafe, engelKatmanlari,\n            QueryTriggerInteraction.Ignore))\n        {\n            return kameraHedefi.position + yon / mesafe\n                * Mathf.Max(0f, carpma.distance - duvarPayi);\n        }\n\n        return konum;\n    }\n\n    private void ImleciKilitle()\n    {\n        Cursor.lockState = CursorLockMode.Locked;\n        Cursor.visible = false;\n    }\n\n    void OnDisable()\n    {\n        Cursor.lockState = CursorLockMode.None;\n        Cursor.visible = true;\n    }\n}"
+                },
+    "pitchLimits":  {
+                        "value":  [
+                                      {
+                                          "seedPitch":  -100,
+                                          "clamped":  -15,
+                                          "actualViewPitch":  -15,
+                                          "matches":  true
+                                      },
+                                      {
+                                          "seedPitch":  100,
+                                          "clamped":  60,
+                                          "actualViewPitch":  59.99999,
+                                          "matches":  true
+                                      }
+                                  ],
+                        "Count":  2
+                    }
+}

@@ -1,0 +1,39 @@
+using UnityEngine;
+
+public class PlayerController : MonoBehaviour
+{
+    public float hareketHizi = 5f;
+    public float donusHizi = 10f;
+
+    private Rigidbody rb;
+    private Vector3 hareket;
+
+    void Start()
+    {
+        rb = GetComponent<Rigidbody>();
+    }
+
+    void Update()
+    {
+        float yatay = Input.GetAxisRaw("Horizontal");
+        float dikey = Input.GetAxisRaw("Vertical");
+
+        hareket = new Vector3(yatay, 0, dikey).normalized;
+    }
+
+    void FixedUpdate()
+    {
+        rb.MovePosition(rb.position +
+            hareket * hareketHizi * Time.fixedDeltaTime);
+
+        if (hareket != Vector3.zero)
+        {
+            Quaternion hedefDonus = Quaternion.LookRotation(hareket);
+
+            rb.MoveRotation(Quaternion.Slerp(
+                rb.rotation,
+                hedefDonus,
+                donusHizi * Time.fixedDeltaTime));
+        }
+    }
+}

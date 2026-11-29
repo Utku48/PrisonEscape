@@ -1,0 +1,140 @@
+PRISON ESCAPE — MAP V2 / OYNANIŞ HAZIRLIĞI
+Sahne: Assets/Scenes/Prison_Level01_V2.unity
+Yedek: Assets/Scenes/Prison_Level01.unity (dosya özeti değişmedi)
+Yeni runtime oynanış kodu yazılmadı. Orijinal modeller, prefablar ve materyaller değiştirilmedi.
+
+ÖLÇÜLER (metre, modül dış ölçüleri)
+Hücreler: 6,6 x 6,6; V1'de 4,8 x 4,8 idi; her kenarda %37,5 artış.
+Hücre içinde duvarlar arası genişlik yaklaşık 5,5 m; derinlik yaklaşık 6,05 m.
+Ana koridor zemini: 6 m; çerçevelerin önünde kalan net geçiş yaklaşık 5,7 m.
+Duvar yüksekliği: 3,8 m.
+Hücre / oda kapı kanadı: 2,5 m genişlik, 3,04 m yükseklik; sabit çerçeve açıklığı 2,68 m.
+Ana çıkış ve avlu: 3,6 m açıklık; iki adet 1,68 m kanat.
+Yemekhane: 19,2 x 8,8.
+Gardiyan odası: 6,6 x 7,6.
+Müdür odası: 6,6 x 7,6.
+Avlu: 19,2 x 14,4.
+Haritanın tamamına Scale uygulanmadı. Bütün ana grupların ölçeği 1 olarak korundu.
+Yatak, tuvalet, raf, masa ve karakterlerin V1 boyutları korundu; yalnızca konumları / yönleri değiştirildi.
+
+THIRD PERSON KAMERA
+Cameras/Main Camera: Perspective, FOV 68, Near Clip 0,12.
+Kamera Player'ın child nesnesi değildir. Player/CameraTarget boş nesnesi oluşturuldu.
+Başlangıç kamerası Player'ın 2,7 m arkasında, 1,55 m yukarısında, sağa 0,35 m kaydırılmıştır.
+Kamera çevresindeki 0,25 m yarıçaplı hacimde çevre Collider'ı bulunmadı.
+Eski izometrik kameralar V2'den kaldırıldı. İnceleme görüntüleri için kullanılan geçici kamera silindi.
+Kamera takip kodu eklenmedi.
+
+KAPILAR
+12 bağımsız hareketli kanat var: 6 hücre, 2 idari oda, 2 avlu, 2 ana çıkış kanadı.
+Kapi pivotları menteşe tarafındadır. Görseller DoorMesh altında; çerçeveler bağımsızdır.
+Her kanatta uygun BoxCollider ve yerçekimsiz kinematic Rigidbody vardır.
+Kapi ve alt parçaları Static değildir.
+Başlangıç Local Rotation bütün kapılarda (0,0,0); sahne kapalı kapılarla kaydedildi.
+
+Environment/Cells/Cell_01/Kapi: kapalı Local Rotation (0,0,0), açık Local Y +90 derece; pivot Local Position (-1.250, 0.078, 0.060).
+Environment/Cells/Cell_02/Kapi: kapalı Local Rotation (0,0,0), açık Local Y +90 derece; pivot Local Position (-1.250, 0.078, 0.060).
+Environment/Cells/Cell_03/Kapi: kapalı Local Rotation (0,0,0), açık Local Y +90 derece; pivot Local Position (-1.250, 0.078, 0.060).
+Environment/Cells/Cell_04/Kapi: kapalı Local Rotation (0,0,0), açık Local Y +90 derece; pivot Local Position (-1.250, 0.078, 0.060).
+Environment/Cells/Cell_05/Kapi: kapalı Local Rotation (0,0,0), açık Local Y +90 derece; pivot Local Position (-1.250, 0.078, 0.060).
+Environment/Cells/Cell_06/Kapi: kapalı Local Rotation (0,0,0), açık Local Y +90 derece; pivot Local Position (-1.250, 0.078, 0.060).
+Environment/Exit/MainGate/Kapi_Left: kapalı Local Rotation (0,0,0), açık Local Y +90 derece; pivot Local Position (-1.700, 0.078, 0.000).
+Environment/Exit/MainGate/Kapi_Right: kapalı Local Rotation (0,0,0), açık Local Y -90 derece; pivot Local Position (1.700, 0.078, 0.000).
+Environment/GuardRoom/DoorAssembly/Kapi: kapalı Local Rotation (0,0,0), açık Local Y +90 derece; pivot Local Position (-1.250, 0.078, 0.060).
+Environment/WardenRoom/DoorAssembly/Kapi: kapalı Local Rotation (0,0,0), açık Local Y -90 derece; pivot Local Position (1.250, 0.078, 0.060).
+Environment/Courtyard/CourtyardGate/Kapi_Left: kapalı Local Rotation (0,0,0), açık Local Y -90 derece; pivot Local Position (-1.700, 0.078, 0.000).
+Environment/Courtyard/CourtyardGate/Kapi_Right: kapalı Local Rotation (0,0,0), açık Local Y +90 derece; pivot Local Position (1.700, 0.078, 0.000).
+
+Hücreler ve gardiyan kapısı içeri +90; müdür kapısı karşı menteşeden içeri -90 açılır.
+Ana çıkış kanatları dışarı -Z yönüne; avlu kanatları +Z yönüne açılır.
+DOTween, Animator, otomatik kapı veya etkileşim kodu eklenmedi.
+
+HÜCRE HIERARCHY
+Cell_01 ... Cell_06
+  Walls
+  Floor
+  BunkBed
+  Toilet
+  Decorations
+  DoorFrame
+  Kapi
+    DoorMesh
+    Lock_Plate
+  PrisonerSpawnPoint
+  InteractionPoint
+
+YERLEŞİM VE GÖRSEL DETAYLAR
+Player Cell_01, DGuilty Cell_02, KGuilty Cell_03, Guilty Cell_06 içinde.
+Gardiyanlar koridor ve gardiyan odasında.
+V1 karakterlerinin bütün eski alt nesne Transform, mesh ve materyal referansları karşılaştırıldı: fark yok.
+Player'a yalnızca CameraTarget boş nesnesi tarafımdan eklendi.
+Çalışma sırasında kullanıcı tarafından eklenen PlayerController.cs ve bileşeni korunmuştur; bu script tarafımdan yazılmadı veya düzenlenmedi.
+Çalışma sırasında eklenen iki GuiltyGreen karakterinin görünümleri, yönleri ve X/Z konumları korundu; merkez pivotları nedeniyle gereken Y düzeltmesi yapıldı ve Characters/Prisoners altında düzenlendi. Spawn noktaları da eklendi.
+Raflar / tabureler hücre arka duvarına alındı; açık kapının arkasında dar cepler bırakılmadı.
+Yemekhane masaları doğal boyutlarında döndürülerek geçişler genişletildi.
+4 dekoratif güvenlik kamerası, 2 mevcut asset dolap, 3 mevcut asset kasa, basketbol potası, 2 bank, kart okuyucu, EXIT ve yönlendirme tabelaları hazır.
+Gardiyan güvenlik masası ve müdür masası / sandalyesi mevcut guard-desk modeliyle korundu.
+7 koridor / yemekhane aydınlatması; mevcut sade renk paleti ve hapishane atmosferi korundu.
+Duvar arkasından görünen eski 3D yazılar, yeni sahneye ait derinlik testi yapan tabela meshleriyle düzeltildi.
+
+WAYPOINTS — HER GRUPTA 4 BOŞ NOKTA
+Waypoints/Guardian1_Waypoints/Point_01: (-5.700, 0.066, -11.300)
+Waypoints/Guardian1_Waypoints/Point_02: (-1.450, 0.066, -13.700)
+Waypoints/Guardian1_Waypoints/Point_03: (-1.450, 0.066, -6.600)
+Waypoints/Guardian1_Waypoints/Point_04: (-1.450, 0.066, 6.600)
+Waypoints/GuardianR_Waypoints/Point_01: (1.450, 0.066, -8.000)
+Waypoints/GuardianR_Waypoints/Point_02: (1.450, 0.066, -1.000)
+Waypoints/GuardianR_Waypoints/Point_03: (1.450, 0.066, 7.800)
+Waypoints/GuardianR_Waypoints/Point_04: (1.450, 0.066, 14.300)
+Waypoints/Warden_Waypoints/Point_01: (6.300, 0.066, -11.800)
+Waypoints/Warden_Waypoints/Point_02: (0.000, 0.066, -8.500)
+Waypoints/Warden_Waypoints/Point_03: (0.000, 0.066, 14.300)
+Waypoints/Warden_Waypoints/Point_04: (0.000, 0.066, 26.000)
+
+GAMEPLAYPOINTS — BOŞ NESNELER
+Spawn noktalarının Y konumları karakter kök pivotlarına göredir; waypoint ve saklanma konumları zemin seviyesindedir.
+GameplayPoints/PlayerSpawnPoint: (-5.900, 1.080, -7.100)
+GameplayPoints/Guardian1SpawnPoint: (-7.000, 1.068, -11.600)
+GameplayPoints/GuardianRSpawnPoint: (1.350, 1.068, 3.700)
+GameplayPoints/WardenSpawnPoint: (6.300, 1.066, -11.800)
+GameplayPoints/PrisonerSpawnPoints/DGuiltySpawnPoint: (6.700, 1.080, -6.600)
+GameplayPoints/PrisonerSpawnPoints/KGuiltySpawnPoint: (-6.700, 1.080, -0.100)
+GameplayPoints/PrisonerSpawnPoints/GuiltySpawnPoint: (6.700, 1.080, 6.500)
+GameplayPoints/PrisonerSpawnPoints/GuiltyGreenSpawnPoint: (-5.618, 1.080, 6.164)
+GameplayPoints/PrisonerSpawnPoints/GuiltyGreen02SpawnPoint: (6.050, 1.080, -1.340)
+GameplayPoints/ItemSpawnPoints/MoneySpawn_01: (8.630, 0.880, -6.600)
+GameplayPoints/ItemSpawnPoints/MoneySpawn_02: (-5.900, 1.132, 12.400)
+GameplayPoints/ItemSpawnPoints/MoneySpawn_03: (5.900, 1.132, 16.200)
+GameplayPoints/ItemSpawnPoints/KeySpawn_01: (-6.300, 1.066, -15.900)
+GameplayPoints/ItemSpawnPoints/CardSpawn_01: (6.300, 0.996, -15.900)
+GameplayPoints/HidingSpots/HidingSpot_01: (-8.100, 0.066, -11.300)
+GameplayPoints/HidingSpots/HidingSpot_02: (8.100, 0.066, -11.300)
+GameplayPoints/HidingSpots/HidingSpot_03: (-7.050, 0.066, 14.100)
+GameplayPoints/ExitPoint: (0.000, 0.066, -20.000)
+
+Her hücrede ayrıca PrisonerSpawnPoint ve girişte InteractionPoint vardır.
+Hiçbir noktaya oyun mekaniği bağlanmadı.
+
+DOĞRULAMA
+1,2 m çapında, 2,35 m yüksekliğinde kontrol kapsülü kullanıldı.
+Kapılar açıkken 0,30 m ızgarada 6380 yürünebilir / zemin desteği olan örneğin tamamı birbirine bağlı.
+6 hücre girişinin her birinde 27 örnek engellenmeden geçti.
+Bütün odalar, çıkış, 12 devriye noktası, 6 etkileşim noktası ve saklanma noktaları erişilebilir.
+12 kapıda 5 derece aralıklarla 228 açılma kontrolü: duvar, mobilya, karakter veya sabit çerçeve ile kesişme yok.
+Eklenen iki karakterden sonra Cell_04 ve Cell_05 kapıları ayrıca 38 örnekte tekrar kontrol edildi: kesişme yok.
+Karakterler zeminden yaklaşık 2 mm yukarıda; çevre ile CapsuleCollider kesişmesi yok.
+Kapılar kontrollerin ardından başlangıç dönüşlerine döndürüldü.
+Son Console sorgusu: hata 0, uyarı 0.
+NavMesh bake edilmedi; NavMeshAgent, AI, kamera takibi, DOTween, GameManager, UI, envanter, ticaret veya ses sistemi tarafımdan eklenmedi.
+
+KARŞILAŞILAN DURUMLAR
+Düzenleme sırasında editör Play Mode'a geçtiği için bir kaydetme denemesi yapılamadı; Edit Mode'a dönüldükten sonra düzeltmeler yeniden uygulanıp kaydedildi.
+Müdür kapısının ilk açılma düzeni ve bazı mobilyalar dar cepler oluşturuyordu; menteşe tarafı / mobilya konumları düzeltilerek bütün yürünebilir örnekler bağlandı.
+Sahne, karakter alt nesneleri ve kapı başlangıç pozları son kontrolde kaydedilmiş durumdadır.
+
+GÖRÜNTÜLER VE RAPOR
+Captures/Prison_Level01_V2/03_third_person_final.png
+Captures/Prison_Level01_V2/06_open_cell_third_person.png
+Captures/Prison_Level01_V2/07_overview_final.png
+Captures/Prison_Level01_V2/validation_v2.json
+

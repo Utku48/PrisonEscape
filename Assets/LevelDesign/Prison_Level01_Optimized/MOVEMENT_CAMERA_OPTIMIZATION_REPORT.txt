@@ -1,0 +1,444 @@
+PRISON ESCAPE — PLAYER MOVEMENT, CAMERA & OPTIMIZATION
+Sahne: Assets/Scenes/Prison_Level01_V2.unity
+Yedek sahne: Assets/Scenes/Backups/Prison_Level01_V2_BeforeMovement_Optimization.unity
+Orijinal PlayerController yedeği: Backups/MovementOptimization/PlayerController.before_20261129_174000.cs.txt
+
+SONUÇ
+Mevcut V2 mimarisi korundu. Yeni AI, NavMesh, DOTween, can/para/ticaret, GameManager, LevelManager veya UI sistemi yazılmadı.
+Yalnızca PlayerController ve CameraController runtime scriptleri üzerinde çalışıldı.
+Sahne Edit Mode'da kaydedildi; test için oluşturulan geçici sahne ve nesneler temizlendi.
+Orijinal modeller / prefablar / mesh assetleri silinmedi. Optimizasyon için ayrı türetilmiş meshler kullanıldı.
+
+ENVANTER ÖLÇÜMÜ — TÜM SAHNE NESNELERİ / RENDERER VE LOD MESHLERİ
+GameObject: 740 -> 568
+Renderer: 504 -> 341
+Collider: 191 -> 187
+MeshCollider: 0 -> 0
+Light: 8 -> 4
+Üçgen: 270874 -> 148360 (%45.23 azalma)
+Benzersiz render materyali referansı: 65 -> 61
+Statik Renderer: 245
+Yazılar: yalnızca CELL 01–06 kaldı; aynı glyph meshleri ve görsel tasarımları korundu.
+Editör anlık draw-call sayaçları: 2795, 1408, 1376.
+Bu sayaçlar Scene View / Game View ve farklı kamera kadrajlarından etkilenir; karşılaştırılabilir tek Game View ölçümü değildir.
+Güvenilir FPS / oyun draw-call kazancı ölçülmedi; tahmin veya performans yüzdesi iddia edilmedi.
+
+OPTİMİZASYON
+10 CELL dışı yazı / tabela grubu kaldırıldı.
+4 fazladan point light ve ilgili küçük armatürler / destekler kaldırıldı; güneş ve 3 point light kaldı.
+2 fazladan güvenlik kamerası kaldırıldı.
+Basketbol potası korundu; 8 küçük ağ parçası kaldırıldı.
+14 çitte yüksek üçgenli tel kıvrımları kaldırılarak düşük poligonlu düz üst teller kullanıldı; çevre parmaklıkları ve fizik sınırları korundu.
+2 masa tablasının 14700 üçgenli geometri parçaları 12 üçgenli basit tablayla değiştirildi; ölçü, materyal, masa / sandalye korundu. Gereksiz ekran / masaüstü detayları sadeleştirildi.
+6 hücrede toplam 132 sabit parmaklık görseli hücre başına paylaşılan tek çelik meshte birleştirildi.
+Hareketli Kapi nesneleri statik meshlerle birleştirilmedi.
+27 küçük dekoratif Renderer'da gölge hesaplaması kapatıldı.
+Varolan 44 ortak Standard materyalde GPU Instancing etkinleştirildi; gereksiz render materyali kopyaları oluşturulmadı.
+Kullanılmayan submesh / materyal slotları temizlendi.
+Statik çevre ve karakter / kapı Static ayarları kontrol edildi.
+12 kapının pivot, local pose ve Collider ölçüleri değişmedi.
+48 korunan oyun / devriye noktası düğümü ve 85 karakter hiyerarşi düğümü karşılaştırıldı.
+Karakter görsellerinde / materyallerinde veya oyun noktalarında fark bulunmadı.
+Kamera rig hedefinin local Y değeri, duvara yaklaşınca kameranın karakter gövdesine girmemesi için 0,70 -> 1,35 olarak bilinçli değiştirildi.
+
+INSPECTOR
+Player:
+- PlayerController.hareketHizi = 5; donusHizi = 10.
+- kameraTransformu = Cameras/Main Camera.
+- Rigidbody: Use Gravity açık, Is Kinematic kapalı, Interpolate, Continuous Dynamic.
+- Constraints: Freeze Rotation X ve Z açık; Y serbest.
+- CapsuleCollider aynı bileşendir: height 2, radius 0,5, center (0,0,0).
+- Sürtünmesiz Player_NoFriction PhysicMaterial atandı; duvara sürtünmede takılmayı azaltır.
+- Player ve alt nesneleri Player katmanında (8).
+Main Camera:
+- CameraController eklendi; kameraHedefi = Characters/Player/CameraTarget.
+- Kamera Player'ın child nesnesi değildir; Cameras altında.
+- Perspective, FOV 68, Near Clip 0,12.
+- Kamera mesafesi 4.
+- Kamera yüksekliği: script varsayılanı 2; bu hapishanede kadraj ve duvar yüksekliğine göre Inspector'da 1,6.
+- Mouse hassasiyeti 3.
+- Takip yumuşatma süresi 0,08.
+- Dikey açı sınırı -15 / +60; gerçek bakış açısı testte bu sınırlarla eşleşti. Başlangıç açısı yükseklik ve mesafeden hesaplanır.
+- Engel maskesi yalnızca Environment (9), değer 512.
+- SphereCast yarıçapı 0,25; duvar payı 0,08.
+- Player / CameraTarget katmanı maskeden ayrıca çıkarılır.
+- Play Mode'da cursor Locked / görünmez; Escape serbest bırakır, sol tıklama yeniden kilitler.
+Environment:
+- Mimari ve hareketli kapılar Environment katmanında (9).
+- Player ile Environment fizik çarpışması açık.
+
+TESTLER
+Gerçek PlayerController bileşeni ve izole Unity 3D fizik sahnesi kullanıldı.
+15 hareket örneği: kamera yaw 0 / 90 / 180; W, S, A, D ve W+D.
+Her örnekte yatay hız 5; çapraz hız 5; yön hatası float toleransında sıfır.
+Dikey hız -3 olarak korundu; fizik adımında yer çekimiyle -3,1962 oldu.
+İlk dönüş adımı 0 -> 18 derece; dönüş anlık sıçramadı.
+Girdi yokken dönüş hatası 0 ve yatay hız 0.
+3 saniyelik hareket simülasyonunda duvar önünde Z=2,225; kapalı kinematic kapı önünde Z=2,44: geçiş olmadı.
+SphereCast: hücre arka duvarı, yan duvar, kapalı kapı ve koridor örneklerinde kamera çevre ile kesişmedi; görüş çizgisi açık kaldı.
+Player katmanındaki kendi Collider algılanmadı.
+Engel kalkınca kamera mesafesi yumuşak şekilde geri geldi.
+Yumuşatılmış konum ayrıca ikinci kez SphereCast ile sınırlandı; köşe arkasına taşmadı.
+Hedef 180 derece döndürülünce kamera orbit yaw değeri değişmedi.
+44 hareketli takip örneğinde geriye kamera adımı görülmedi; 46 durgun örnekte konum aralığı yaklaşık 0,149 mm idi.
+Son CameraTarget düzeniyle duvara yakın, fiziksel olarak geçerli duruşta kamera CapsuleCollider / şapka içine girmedi.
+Son kadraj: ayak viewport Y=0.087, baş Y=0.481; her ikisi ekran içinde.
+Kapılar açıkken 6380 / 6380 yürünebilir örnek bağlı; tüm oda, kapı girişi ve oyun noktası kontrolleri geçti.
+Kapılar başlangıç kapalı pozlarına geri döndürüldü.
+Son Unity Console sorgusu: hata 0, uyarı 0.
+
+DOĞRULAMA SINIRI / KARŞILAŞILAN DURUMLAR
+Computer Use masaüstü giriş köprüsü iki denemede bulunamadı (native pipe, os error 2); alternatif arayüz de aynı nedenle bağlanamadı.
+Unity Game View olay kuyruğu denendi; Legacy Input Manager'a fiziksel tuş / mouse girdisi iletmedi.
+Bu nedenle gerçek klavye / mouse / Escape kullanıcı testi doğrulanamadı.
+Input Manager WASD ve Mouse X/Y eşlemeleri doğrudan kontrol edildi.
+Otomatik yön / hız / fizik testleri gerçek controller metodları ve Rigidbody simülasyonunda çalıştırıldı; manuel giriş testi olarak raporlanmadı.
+Yeni sahne fizik testinin Edit Mode'da oluşturulmasına Unity izin vermedi; test Play Mode'da izole fizik sahnesine taşındı.
+Düzenlemeler sonunda Play Mode kapatıldı ve sahne kaydedildi.
+
+KALDIRILAN / BİRLEŞTİRİLEN NESNELERİN TAM LİSTESİ
+Environment/GuardRoom/Floor_Room_Label — CELL disindaki dekoratif yazi / tabela (1 GameObject)
+Environment/GuardRoom/DoorAssembly/Room_Door_Sign — CELL disindaki dekoratif yazi / tabela (3 GameObject)
+Environment/WardenRoom/Floor_Room_Label — CELL disindaki dekoratif yazi / tabela (1 GameObject)
+Environment/WardenRoom/Warden_Reserved_Label — CELL disindaki dekoratif yazi / tabela (1 GameObject)
+Environment/WardenRoom/DoorAssembly/Room_Door_Sign — CELL disindaki dekoratif yazi / tabela (3 GameObject)
+Environment/Courtyard/Courtyard_Floor_Label — CELL disindaki dekoratif yazi / tabela (1 GameObject)
+Environment/Exit/MainGate/EXIT_Sign — CELL disindaki dekoratif yazi / tabela (1 GameObject)
+Environment/Decorations/Entry_Floor_Label — CELL disindaki dekoratif yazi / tabela (1 GameObject)
+Environment/Decorations/Cell_Block_Label — CELL disindaki dekoratif yazi / tabela (1 GameObject)
+Environment/Decorations/Exit_Direction — CELL disindaki dekoratif yazi / tabela (3 GameObject)
+Environment/Decorations/SecurityCamera_02 — Fazladan dekoratif guvenlik kamerasi (5 GameObject)
+Environment/Decorations/SecurityCamera_03 — Fazladan dekoratif guvenlik kamerasi (5 GameObject)
+Environment/Courtyard/Basketball_Hoop/Net_Strand — Kucuk dekoratif basketbol agi (1 GameObject)
+Environment/Courtyard/Basketball_Hoop/Net_Strand — Kucuk dekoratif basketbol agi (1 GameObject)
+Environment/Courtyard/Basketball_Hoop/Net_Strand — Kucuk dekoratif basketbol agi (1 GameObject)
+Environment/Courtyard/Basketball_Hoop/Net_Strand — Kucuk dekoratif basketbol agi (1 GameObject)
+Environment/Courtyard/Basketball_Hoop/Net_Strand — Kucuk dekoratif basketbol agi (1 GameObject)
+Environment/Courtyard/Basketball_Hoop/Net_Strand — Kucuk dekoratif basketbol agi (1 GameObject)
+Environment/Courtyard/Basketball_Hoop/Net_Strand — Kucuk dekoratif basketbol agi (1 GameObject)
+Environment/Courtyard/Basketball_Hoop/Net_Strand — Kucuk dekoratif basketbol agi (1 GameObject)
+Lighting/Corridor_Lamp_01 — Fazladan isik / kucuk armatur (1 GameObject)
+Lighting/Fixture — Fazladan isik / kucuk armatur (1 GameObject)
+Lighting/Diffuser — Fazladan isik / kucuk armatur (1 GameObject)
+Lighting/Corridor_Lamp_03 — Fazladan isik / kucuk armatur (1 GameObject)
+Lighting/Fixture — Fazladan isik / kucuk armatur (1 GameObject)
+Lighting/Diffuser — Fazladan isik / kucuk armatur (1 GameObject)
+Lighting/Corridor_Lamp_05 — Fazladan isik / kucuk armatur (1 GameObject)
+Lighting/Fixture — Fazladan isik / kucuk armatur (1 GameObject)
+Lighting/Diffuser — Fazladan isik / kucuk armatur (1 GameObject)
+Lighting/Corridor_Lamp_07 — Fazladan isik / kucuk armatur (1 GameObject)
+Environment/Walls/Lighting_Support_Beam_01 — Kaldirilan armaturun tekrarlanan destek kirişi (1 GameObject)
+Environment/Walls/Lighting_Support_Beam_03 — Kaldirilan armaturun tekrarlanan destek kirişi (1 GameObject)
+Environment/Walls/Lighting_Support_Beam_05 — Kaldirilan armaturun tekrarlanan destek kirişi (1 GameObject)
+Environment/Walls/Lighting_Support_Beam_07 — Kaldirilan armaturun tekrarlanan destek kirişi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Jamb_-1 — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/EdgePost — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Jamb_1 — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/EdgePost — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_01/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Jamb_-1 — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/EdgePost — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Jamb_1 — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/EdgePost — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_02/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Jamb_-1 — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/EdgePost — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Jamb_1 — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/EdgePost — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_03/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Jamb_-1 — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/EdgePost — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Jamb_1 — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/EdgePost — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_04/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Jamb_-1 — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/EdgePost — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Jamb_1 — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/EdgePost — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_05/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Jamb_-1 — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/EdgePost — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Jamb_1 — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/EdgePost — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Rail — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+Environment/Cells/Cell_06/DoorFrame/Fixed_Bar — Sabit hucre parmakliklari ortak meshte birlestirildi (1 GameObject)
+
+PLAYERCONTROLLER.CS — TAM KOD
+using UnityEngine;
+
+[RequireComponent(typeof(Rigidbody), typeof(CapsuleCollider))]
+public class PlayerController : MonoBehaviour
+{
+    public float hareketHizi = 5f;
+    public float donusHizi = 10f;
+    public Transform kameraTransformu;
+
+    private Rigidbody fizikGovdesi;
+    private Vector2 hareketGirdisi;
+
+    void Awake()
+    {
+        fizikGovdesi = GetComponent<Rigidbody>();
+
+        if (kameraTransformu == null && Camera.main != null)
+            kameraTransformu = Camera.main.transform;
+    }
+
+    void Update()
+    {
+        hareketGirdisi.x = Input.GetAxisRaw("Horizontal");
+        hareketGirdisi.y = Input.GetAxisRaw("Vertical");
+    }
+
+    void FixedUpdate()
+    {
+        if (kameraTransformu == null)
+            return;
+
+        Vector3 ileri = kameraTransformu.forward;
+        Vector3 sag = kameraTransformu.right;
+        ileri.y = 0f;
+        sag.y = 0f;
+        ileri.Normalize();
+        sag.Normalize();
+
+        Vector3 hareketYonu = ileri * hareketGirdisi.y + sag * hareketGirdisi.x;
+        hareketYonu = Vector3.ClampMagnitude(hareketYonu, 1f);
+
+        // Dikey hiz yer cekimine birakilir.
+        fizikGovdesi.velocity = new Vector3(
+            hareketYonu.x * hareketHizi,
+            fizikGovdesi.velocity.y,
+            hareketYonu.z * hareketHizi);
+
+        if (hareketYonu.sqrMagnitude > 0.001f)
+        {
+            Quaternion hedefDonus = Quaternion.LookRotation(hareketYonu);
+            fizikGovdesi.MoveRotation(Quaternion.Slerp(
+                fizikGovdesi.rotation,
+                hedefDonus,
+                donusHizi * Time.fixedDeltaTime));
+        }
+    }
+}
+
+
+CAMERACONTROLLER.CS — TAM KOD
+using UnityEngine;
+
+[RequireComponent(typeof(Camera))]
+public class CameraController : MonoBehaviour
+{
+    public Transform kameraHedefi;
+    public float kameraMesafesi = 4f;
+    public float kameraYuksekligi = 2f;
+    public float mouseHassasiyeti = 3f;
+    public float takipYumusatmaSuresi = 0.08f;
+    public float minimumDikeyAci = -15f;
+    public float maksimumDikeyAci = 60f;
+
+    public LayerMask engelKatmanlari;
+    public float carpismaYaricapi = 0.25f;
+    public float duvarPayi = 0.08f;
+
+    private float yatayAci;
+    private float dikeyAci;
+    private Vector3 takipHizi;
+
+    void Start()
+    {
+        if (kameraHedefi == null)
+        {
+            Debug.LogWarning("CameraTarget referansi atanmamis.", this);
+            enabled = false;
+            return;
+        }
+
+        yatayAci = transform.eulerAngles.y;
+        dikeyAci = Mathf.Clamp(
+            Mathf.Atan2(kameraYuksekligi, kameraMesafesi) * Mathf.Rad2Deg,
+            minimumDikeyAci, maksimumDikeyAci);
+
+        // Player ve CameraTarget ayni katmanda bulunur.
+        engelKatmanlari &= ~(1 << kameraHedefi.gameObject.layer);
+        ImleciKilitle();
+    }
+
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+        }
+        else if (Input.GetMouseButtonDown(0))
+        {
+            ImleciKilitle();
+        }
+
+        if (Cursor.lockState != CursorLockMode.Locked)
+            return;
+
+        yatayAci += Input.GetAxis("Mouse X") * mouseHassasiyeti;
+        dikeyAci -= Input.GetAxis("Mouse Y") * mouseHassasiyeti;
+        dikeyAci = Mathf.Clamp(dikeyAci, minimumDikeyAci, maksimumDikeyAci);
+    }
+
+    void LateUpdate()
+    {
+        if (kameraHedefi == null)
+            return;
+
+        Quaternion donus = Quaternion.Euler(dikeyAci, yatayAci, 0f);
+        float yorungeMesafesi = new Vector2(kameraMesafesi, kameraYuksekligi).magnitude;
+        Vector3 istenenKonum = kameraHedefi.position
+            - donus * Vector3.forward * yorungeMesafesi;
+
+        Vector3 hedefKonum = KameraCarpismasiniDuzelt(istenenKonum);
+        Vector3 yumusakKonum = Vector3.SmoothDamp(
+            transform.position, hedefKonum, ref takipHizi,
+            Mathf.Max(0.01f, takipYumusatmaSuresi));
+
+        // Yumusatma da kose veya duvarin arkasina tasmasin.
+        Vector3 guvenliKonum = KameraCarpismasiniDuzelt(yumusakKonum);
+        if ((guvenliKonum - yumusakKonum).sqrMagnitude > 0.0001f)
+            takipHizi = Vector3.zero;
+
+        transform.position = guvenliKonum;
+        Vector3 bakisYonu = kameraHedefi.position - transform.position;
+        if (bakisYonu.sqrMagnitude > 0.001f)
+            transform.rotation = Quaternion.LookRotation(bakisYonu);
+    }
+
+    private Vector3 KameraCarpismasiniDuzelt(Vector3 konum)
+    {
+        Vector3 yon = konum - kameraHedefi.position;
+        float mesafe = yon.magnitude;
+        if (mesafe < 0.001f)
+            return konum;
+
+        RaycastHit carpma;
+        if (Physics.SphereCast(kameraHedefi.position, carpismaYaricapi,
+            yon / mesafe, out carpma, mesafe, engelKatmanlari,
+            QueryTriggerInteraction.Ignore))
+        {
+            return kameraHedefi.position + yon / mesafe
+                * Mathf.Max(0f, carpma.distance - duvarPayi);
+        }
+
+        return konum;
+    }
+
+    private void ImleciKilitle()
+    {
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+    }
+
+    void OnDisable()
+    {
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+    }
+}
