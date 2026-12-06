@@ -10,6 +10,8 @@ public class PlayerController : MonoBehaviour
     private Rigidbody fizikGovdesi;
     private Vector2 hareketGirdisi;
 
+    public bool key = false;
+
     void Awake()
     {
         fizikGovdesi = GetComponent<Rigidbody>();
@@ -54,4 +56,14 @@ public class PlayerController : MonoBehaviour
                 donusHizi * Time.fixedDeltaTime));
         }
     }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.CompareTag("key"))
+        {
+            key = true;
+            Destroy(other.gameObject);
+        }
+    }
+
 }
