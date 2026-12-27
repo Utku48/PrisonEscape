@@ -11,6 +11,7 @@ public class PlayerController : MonoBehaviour
     private Vector2 hareketGirdisi;
 
     public bool key = false;
+    public bool exitKey = false;
 
     void Awake()
     {

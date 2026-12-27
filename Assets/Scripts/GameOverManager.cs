@@ -12,7 +12,9 @@ public class GameOverManager : MonoBehaviour
     public TMP_Text baslik;
     public Button tekrarDene;
 
-    private bool bitti;
+    public TMP_Text aciklama;
+    public GameplayUI arayuz;
+    public bool Bitti { get; private set; }
 
     void Awake()
     {
@@ -20,10 +22,13 @@ public class GameOverManager : MonoBehaviour
         tekrarDene.onClick.AddListener(TekrarDene);
     }
 
-    public void Yakalandin()
+    public void Yakalandin(string neden = "Gardiyan seni yakaladı!")
     {
-        if (bitti) return;
-        bitti = true;
+        if (Bitti) return;
+        Bitti = true;
+        aciklama.text = neden;
+        arayuz.gameObject.SetActive(false);
+        oyuncu.GetComponent<PlayerInteraction>().enabled = false;
 
         oyuncu.enabled = false;
         Rigidbody govde = oyuncu.GetComponent<Rigidbody>();

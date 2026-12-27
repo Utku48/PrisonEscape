@@ -17,15 +17,15 @@ public class GuardianController : MonoBehaviour
 
     [Header("Hareket")]
     [Min(0)] public float devriyeHizi = 2f;
-    [Min(0)] public float kovalamaHizi = 4.5f;
+    [Min(0)] public float kovalamaHizi = 5.75f;
     [Min(0)] public float donusHizi = 5f;
     [Min(0)] public float beklemeSuresi = 1f;
 
     [Header("Algılama")]
-    [Min(0.1f)] public float gorusMesafesi = 5f;
-    [Range(1, 180)] public float gorusAcisi = 70f;
+    [Min(0.1f)] public float gorusMesafesi = 12f;
+    [Range(1, 180)] public float gorusAcisi = 100f;
     [Tooltip("Açıksa oyuncu görülür görülmez yakalanır. Kapalıysa önce kovalama başlar.")]
-    public bool anindaYakala = true;
+    public bool anindaYakala = false;
     [Min(0)] public float algilamaSuresi = 2f;
     [Range(0, 1)] public float saydamlik = 0.25f;
     [Min(0)] public float yakalamaMesafesi = 1.2f;
@@ -37,40 +37,47 @@ public class GuardianController : MonoBehaviour
     private float sonrakiTakip;
     private bool yakalandi;
 
-    private const int Dilim = 36;
-    private readonly Vector3[] koseler = new Vector3[Dilim + 2];
-    private Mesh yelpaze;
-    private Material renk;
+    [Header("Anahtar çalma")]
+    public Transform anahtarBolgesi;
+    [Min(0.1f)] public float calmaMesafesi = 1.8f;
+
+    private DetectionZone alan;
 
     void Start()
     {
         ajan = GetComponent<NavMeshAgent>();
         ajan.updateRotation = false;
+        ajan.isStopped = false;
         ajan.speed = devriyeHizi;
         hedef = noktaA;
         ajan.SetDestination(hedef.position);
-        GorusAlaniOlustur();
+        alan = new DetectionZone(transform, gorusAlani, engeller);
     }
 
     void Update()
     {
         if (yakalandi) return;
-
-        Vector3 yon = ajan.desiredVelocity;
-        yon.y = 0f;
-        if (yon.sqrMagnitude > 0.001f)
-            transform.rotation = Quaternion.Slerp(transform.rotation,
-                Quaternion.LookRotation(yon), donusHizi * Time.deltaTime);
+        if (oyunSonu.Bitti)
+        {
+            ajan.isStopped = true;
+            return;
+        }
 
         Vector3 fark = oyuncu.position - transform.position;
         fark.y = 0f;
 
         if (MevcutDurum == Durum.Patrol)
         {
-            DevriyeGez();
             bool gorunuyor = fark.magnitude <= gorusMesafesi
                 && Vector3.Angle(transform.forward, fark) <= gorusAcisi / 2f
                 && YolAcik(fark);
+
+            // Algılama tamamlanmadan oyuncunun yanından geçme.
+            if (ajan.isStopped != gorunuyor)
+                ajan.isStopped = gorunuyor;
+
+            if (!gorunuyor)
+                DevriyeGez();
 
             if (gorunuyor && anindaYakala)
             {
@@ -83,7 +90,9 @@ public class GuardianController : MonoBehaviour
             if (gorunuyor && gorulme >= algilamaSuresi)
             {
                 MevcutDurum = Durum.Chase;
+                ajan.isStopped = false;
                 ajan.speed = kovalamaHizi;
+                sonrakiTakip = 0f;
                 Debug.Log("Oyuncu fark edildi!");
             }
         }
@@ -100,9 +109,17 @@ public class GuardianController : MonoBehaviour
             if (Time.time >= sonrakiTakip)
             {
                 sonrakiTakip = Time.time + 0.1f;
-                ajan.SetDestination(oyuncu.position - Vector3.up * ajan.baseOffset);
+                Vector3 ayak = oyuncu.position - Vector3.up * ajan.baseOffset;
+                if (NavMesh.SamplePosition(ayak, out NavMeshHit hedefNokta, 0.8f, ajan.areaMask))
+                    ajan.SetDestination(hedefNokta.position);
             }
         }
+
+        Vector3 yon = ajan.isStopped ? fark : ajan.desiredVelocity;
+        yon.y = 0f;
+        if (yon.sqrMagnitude > 0.001f)
+            transform.rotation = Quaternion.Slerp(transform.rotation,
+                Quaternion.LookRotation(yon), donusHizi * Time.deltaTime);
     }
 
     void OyuncuyuYakala()
@@ -133,45 +150,27 @@ public class GuardianController : MonoBehaviour
             engeller, QueryTriggerInteraction.Ignore);
     }
 
-    void GorusAlaniOlustur()
+    public bool AnahtarCalinabilir()
     {
-        yelpaze = new Mesh { name = "DetectionZone" };
-        yelpaze.MarkDynamic();
-        yelpaze.vertices = koseler;
-        int[] ucgenler = new int[Dilim * 3];
-        for (int i = 0; i < Dilim; i++)
-        {
-            ucgenler[3 * i] = 0;
-            ucgenler[3 * i + 1] = i + 1;
-            ucgenler[3 * i + 2] = i + 2;
-        }
-        yelpaze.triangles = ucgenler;
-        gorusAlani.sharedMesh = yelpaze;
-        renk = gorusAlani.GetComponent<MeshRenderer>().material;
+        if (MevcutDurum != Durum.Patrol || gorulme > 0f || oyunSonu.Bitti) return false;
+
+        Vector3 fark = oyuncu.position - transform.position;
+        fark.y = 0f;
+        Vector3 arka = anahtarBolgesi.position - transform.position;
+        return fark.magnitude <= calmaMesafesi
+            && Vector3.Dot(arka.normalized, fark.normalized) > 0.5f
+            && YolAcik(fark);
     }
 
     void LateUpdate()
     {
-        if (yakalandi) return;
-
-        // Algılama ile aynı yükseklikten bakarak yelpazeyi duvarlarda kes.
-        for (int i = 0; i <= Dilim; i++)
-        {
-            float aci = gorusAcisi * ((float)i / Dilim - 0.5f);
-            Vector3 yon = Quaternion.Euler(0f, aci, 0f) * Vector3.forward;
-            bool engelVar = Physics.Raycast(transform.position, transform.TransformDirection(yon),
-                out RaycastHit temas, gorusMesafesi, engeller, QueryTriggerInteraction.Ignore);
-            koseler[i + 1] = yon * (engelVar ? temas.distance : gorusMesafesi);
-        }
-        yelpaze.vertices = koseler;
-        yelpaze.RecalculateBounds();
+        if (oyunSonu.Bitti) return;
         float oran = Mathf.Clamp01(gorulme / Mathf.Max(0.01f, algilamaSuresi));
-        renk.color = new Color(1f, 0.045f, 0.035f, Mathf.Clamp01(saydamlik + oran * 0.18f));
+        alan.Ciz(gorusAcisi, gorusMesafesi, saydamlik + oran * 0.18f);
     }
 
     void OnDestroy()
     {
-        Destroy(yelpaze);
-        Destroy(renk);
+        alan?.Temizle();
     }
 }
